@@ -1260,22 +1260,22 @@
     "enabled": true
   },
   {
-    "expression": "/*#Radarr*/ /*WEB-DL Tier 3*/ queryType=='movie' ? quality(regexMatched(streams, \"ABM\", \"AJP69\", \"BLUTONiUM\", \"BTW\", \"CasStudio\", \"Cinefeel\", \"CRFW\", \"CtrlHD\", \"HHWEB\", \"KHN\", \"KiNGS\", \"LAZY\", \"monkee\", \"MZABI\", \"NOSiViD\", \"NPMS\", \"NTG\", \"QOQ\", \"SA89\", \"SbR\", \"SMURF\", \"TeamSyndicate\", \"TOMMY\", \"TVSmash\", \"WELP\", \"XEBEC\", \"ZoroSenpai\", \"MADSKY\", \"FIEND\", \"SWEY\"), \"WEB-DL\") : []",
+    "expression": "/*#Radarr*/ /*WEB-DL Tier 3*/ queryType=='movie' ? quality(regexMatched(streams, \"ABM\", \"AJP69\", \"BLUTONiUM\", \"BTW\", \"CasStudio\", \"Cinefeel\", \"CRFW\", \"CtrlHD\", \"KHN\", \"KiNGS\", \"LAZY\", \"monkee\", \"MZABI\", \"NOSiViD\", \"NPMS\", \"NTG\", \"QOQ\", \"SA89\", \"SbR\", \"SMURF\", \"TeamSyndicate\", \"TOMMY\", \"TVSmash\", \"WELP\", \"XEBEC\", \"ZoroSenpai\", \"MADSKY\", \"FIEND\", \"SWEY\", \"CHORTLE\", \"ALLEYESONME\"), \"WEB-DL\") : []",
     "score": 60,
     "enabled": true
   },
   {
-    "expression": "/*#Sonarr*/ /*WEB-DL Tier 3*/ queryType=='series' ? quality(regexMatched(streams, \"ABM\", \"AJP69\", \"BLUTONiUM\", \"BTW\", \"CasStudio\", \"Cinefeel\", \"CRFW\", \"CtrlHD\", \"HHWEB\", \"KHN\", \"KiNGS\", \"LAZY\", \"monkee\", \"MZABI\", \"NOSiViD\", \"NPMS\", \"NTG\", \"QOQ\", \"SA89\", \"SbR\", \"SMURF\", \"TeamSyndicate\", \"TOMMY\", \"TVSmash\", \"WELP\", \"XEBEC\", \"ZoroSenpai\", \"MADSKY\", \"FIEND\", \"SWEY\"), \"WEB-DL\") : []",
+    "expression": "/*#Sonarr*/ /*WEB-DL Tier 3*/ queryType=='series' ? quality(regexMatched(streams, \"ABM\", \"AJP69\", \"BLUTONiUM\", \"BTW\", \"CasStudio\", \"Cinefeel\", \"CRFW\", \"CtrlHD\", \"KHN\", \"KiNGS\", \"LAZY\", \"monkee\", \"MZABI\", \"NOSiViD\", \"NPMS\", \"NTG\", \"QOQ\", \"SA89\", \"SbR\", \"SMURF\", \"TeamSyndicate\", \"TOMMY\", \"TVSmash\", \"WELP\", \"XEBEC\", \"ZoroSenpai\", \"MADSKY\", \"FIEND\", \"SWEY\", \"CHORTLE\", \"ALLEYESONME\"), \"WEB-DL\") : []",
     "score": 60,
     "enabled": true
   },
   {
-    "expression": "/*#Radarr*/ /*WEB-DL Tier 4*/ queryType=='movie' ? quality(regexMatched(streams, \"APEX\", \"BTN\", \"dB\", \"PTP\", \"RTN\", \"SiC\", \"ViSUM\", \"BLOOM\"), \"WEB-DL\") : []",
+    "expression": "/*#Radarr*/ /*WEB-DL Tier 4*/ queryType=='movie' ? quality(regexMatched(streams, \"APEX\", \"BTN\", \"dB\", \"PTP\", \"RTN\", \"SiC\", \"ViSUM\", \"BLOOM\", \"HHWEB\"), \"WEB-DL\") : []",
     "score": 40,
     "enabled": true
   },
   {
-    "expression": "/*#Sonarr*/ /*WEB-DL Tier 4*/ queryType=='series' ? quality(regexMatched(streams, \"APEX\", \"BTN\", \"dB\", \"PTP\", \"RTN\", \"SiC\", \"ViSUM\", \"BLOOM\"), \"WEB-DL\") : []",
+    "expression": "/*#Sonarr*/ /*WEB-DL Tier 4*/ queryType=='series' ? quality(regexMatched(streams, \"APEX\", \"BTN\", \"dB\", \"PTP\", \"RTN\", \"SiC\", \"ViSUM\", \"BLOOM\", \"HHWEB\"), \"WEB-DL\") : []",
     "score": 40,
     "enabled": true
   },

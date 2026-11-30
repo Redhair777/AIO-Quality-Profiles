@@ -55,6 +55,11 @@
     "score": 0
   },
   {
+    "name": "ALLEYESONME",
+    "pattern": "/(?<=^|[\\s.-])ALLEYESONME\\b/i",
+    "score": 0
+  },
+  {
     "name": "AOC",
     "pattern": "/(?<=^|[\\s.-])AOC\\b/i",
     "score": 0
@@ -307,6 +312,11 @@
   {
     "name": "CHD",
     "pattern": "/(?<=^|[\\s.-])CHD\\b/i",
+    "score": 0
+  },
+  {
+    "name": "CHORTLE",
+    "pattern": "/(?<=^|[\\s.-])CHORTLE\\b/i",
     "score": 0
   },
   {
