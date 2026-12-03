@@ -420,12 +420,12 @@
     "enabled": true
   },
   {
-    "expression": "/*#Radarr*/ /*Banned Groups*/ queryType=='movie' ? regexMatched(streams, \"4K4U\", \"AOC\", \"AROMA\", \"BeyondHD\", \"BiTOR\", \"BLASPHEMY\", \"BOLS\", \"BTM\", \"CLASSiCALHD\", \"CREATiVE24\", \"d3g\", \"DepraveD\", \"DeViSiVE\", \"DRX\", \"E\", \"FGT\", \"Flights\", \"HDS\", \"jennaortegaUHD\", \"KC\", \"LAMA\", \"MgB\", \"NAHOM\", \"NhaNc3\", \"NoGroup\", \"OEPlus\", \"SasukeducK\", \"SHD\", \"ShieldBearer\", \"STUTTERSHIT\", \"tarunk9c\", \"TEKNO3D\", \"Telly\", \"UnKn0wn\", \"VD0N\", \"VECTOR\", \"VisionXpert\", \"x0r\", \"YIFY\", \"YTS\", \"OFT\", \"nikt0\", \"SM737\", \"SumVision\", \"MAMA\", \"JFF\", \"rbb\", \"Casius08\", \"NaNi\", \"NiCEHEVC\", \"Nostromo\", \"SPx\", \"seedpool\", \"Aisha\", \"WKS\", \"SPiRiT\") : []",
+    "expression": "/*#Radarr*/ /*Banned Groups*/ queryType=='movie' ? regexMatched(streams, \"4K4U\", \"AOC\", \"AROMA\", \"BeyondHD\", \"BiTOR\", \"BLASPHEMY\", \"BOLS\", \"BTM\", \"CLASSiCALHD\", \"CREATiVE24\", \"d3g\", \"DepraveD\", \"DeViSiVE\", \"DRX\", \"E\", \"FGT\", \"Flights\", \"HDS\", \"jennaortegaUHD\", \"KC\", \"LAMA\", \"MgB\", \"NAHOM\", \"NhaNc3\", \"NoGroup\", \"OEPlus\", \"SasukeducK\", \"SHD\", \"ShieldBearer\", \"STUTTERSHIT\", \"tarunk9c\", \"TEKNO3D\", \"Telly\", \"UnKn0wn\", \"VD0N\", \"VisionXpert\", \"x0r\", \"YIFY\", \"YTS\", \"OFT\", \"nikt0\", \"SM737\", \"SumVision\", \"JFF\", \"rbb\", \"Casius08\", \"NaNi\", \"NiCEHEVC\", \"Nostromo\", \"SPx\", \"seedpool\", \"Aisha\", \"WKS\", \"SPiRiT\") : []",
     "score": -999999,
     "enabled": true
   },
   {
-    "expression": "/*#Sonarr*/ /*Banned Groups*/ queryType=='series' ? regexMatched(streams, \"4K4U\", \"AOC\", \"AROMA\", \"BeyondHD\", \"BiTOR\", \"BLASPHEMY\", \"BOLS\", \"BTM\", \"CLASSiCALHD\", \"CREATiVE24\", \"d3g\", \"DepraveD\", \"DeViSiVE\", \"DRX\", \"E\", \"FGT\", \"Flights\", \"HDS\", \"jennaortegaUHD\", \"KC\", \"LAMA\", \"MgB\", \"NAHOM\", \"NhaNc3\", \"NoGroup\", \"OEPlus\", \"SasukeducK\", \"SHD\", \"ShieldBearer\", \"STUTTERSHIT\", \"tarunk9c\", \"TEKNO3D\", \"Telly\", \"UnKn0wn\", \"VD0N\", \"VECTOR\", \"VisionXpert\", \"x0r\", \"YIFY\", \"YTS\", \"OFT\", \"nikt0\", \"SM737\", \"SumVision\", \"MAMA\", \"JFF\", \"rbb\", \"Casius08\", \"NaNi\", \"NiCEHEVC\", \"Nostromo\", \"SPx\", \"seedpool\", \"Aisha\", \"WKS\", \"SPiRiT\") : []",
+    "expression": "/*#Sonarr*/ /*Banned Groups*/ queryType=='series' ? regexMatched(streams, \"4K4U\", \"AOC\", \"AROMA\", \"BeyondHD\", \"BiTOR\", \"BLASPHEMY\", \"BOLS\", \"BTM\", \"CLASSiCALHD\", \"CREATiVE24\", \"d3g\", \"DepraveD\", \"DeViSiVE\", \"DRX\", \"E\", \"FGT\", \"Flights\", \"HDS\", \"jennaortegaUHD\", \"KC\", \"LAMA\", \"MgB\", \"NAHOM\", \"NhaNc3\", \"NoGroup\", \"OEPlus\", \"SasukeducK\", \"SHD\", \"ShieldBearer\", \"STUTTERSHIT\", \"tarunk9c\", \"TEKNO3D\", \"Telly\", \"UnKn0wn\", \"VD0N\", \"VisionXpert\", \"x0r\", \"YIFY\", \"YTS\", \"OFT\", \"nikt0\", \"SM737\", \"SumVision\", \"JFF\", \"rbb\", \"Casius08\", \"NaNi\", \"NiCEHEVC\", \"Nostromo\", \"SPx\", \"seedpool\", \"Aisha\", \"WKS\", \"SPiRiT\") : []",
     "score": -999999,
     "enabled": true
   },
@@ -450,12 +450,12 @@
     "enabled": true
   },
   {
-    "expression": "/*#Radarr*/ /*Banned Language Groups*/ queryType=='movie' ? regexMatched(streams, \"CYPHER\", \"TURG\", \"NIMA4K\", \"pmHD\", \"TvR\", \"tokar86a\", \"KiNGSMAN\", \"4kHdHub\", \"CPTN5DW\", \"PMI\", \"ViSTA\", \"LACTATO\", \"TOSSATO\") : []",
+    "expression": "/*#Radarr*/ /*Banned Language Groups*/ queryType=='movie' ? regexMatched(streams, \"CYPHER\", \"TURG\", \"NIMA4K\", \"pmHD\", \"TvR\", \"tokar86a\", \"KiNGSMAN\", \"4kHdHub\", \"CPTN5DW\", \"PMI\", \"ViSTA\", \"LACTATO\", \"TOSSATO\", \"MAMA\", \"VECTOR\") : []",
     "score": -999999,
     "enabled": true
   },
   {
-    "expression": "/*#Sonarr*/ /*Banned Language Groups*/ queryType=='series' ? regexMatched(streams, \"CYPHER\", \"TURG\", \"NIMA4K\", \"pmHD\", \"TvR\", \"tokar86a\", \"KiNGSMAN\", \"4kHdHub\", \"CPTN5DW\", \"PMI\", \"ViSTA\", \"LACTATO\", \"TOSSATO\") : []",
+    "expression": "/*#Sonarr*/ /*Banned Language Groups*/ queryType=='series' ? regexMatched(streams, \"CYPHER\", \"TURG\", \"NIMA4K\", \"pmHD\", \"TvR\", \"tokar86a\", \"KiNGSMAN\", \"4kHdHub\", \"CPTN5DW\", \"PMI\", \"ViSTA\", \"LACTATO\", \"TOSSATO\", \"MAMA\", \"VECTOR\") : []",
     "score": -999999,
     "enabled": true
   },
@@ -1025,12 +1025,12 @@
     "enabled": true
   },
   {
-    "expression": "/*#Radarr*/ /*WEB-DL Tier 4*/ queryType=='movie' ? quality(regexMatched(streams, \"APEX\", \"BTN\", \"dB\", \"PTP\", \"RTN\", \"SiC\", \"ViSUM\", \"BLOOM\", \"HHWEB\"), \"WEB-DL\") : []",
+    "expression": "/*#Radarr*/ /*WEB-DL Tier 4*/ queryType=='movie' ? quality(regexMatched(streams, \"APEX\", \"dB\", \"PTP\", \"RTN\", \"SiC\", \"ViSUM\", \"BLOOM\", \"HHWEB\"), \"WEB-DL\") : []",
     "score": 40,
     "enabled": true
   },
   {
-    "expression": "/*#Sonarr*/ /*WEB-DL Tier 4*/ queryType=='series' ? quality(regexMatched(streams, \"APEX\", \"BTN\", \"dB\", \"PTP\", \"RTN\", \"SiC\", \"ViSUM\", \"BLOOM\", \"HHWEB\"), \"WEB-DL\") : []",
+    "expression": "/*#Sonarr*/ /*WEB-DL Tier 4*/ queryType=='series' ? quality(regexMatched(streams, \"APEX\", \"dB\", \"PTP\", \"RTN\", \"SiC\", \"ViSUM\", \"BLOOM\", \"HHWEB\"), \"WEB-DL\") : []",
     "score": 40,
     "enabled": true
   },
