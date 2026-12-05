@@ -1036,7 +1036,7 @@
   },
   {
     "expression": "/*#Radarr*/ /*Movies Anywhere Enhancement*/ queryType=='movie' ? negate(quality(negate(resolution(regexMatched(streams, \"Movies Anywhere\"), \"2160p\"), regexMatched(streams, \"Movies Anywhere\")), \"WEBRip\"), negate(resolution(regexMatched(streams, \"Movies Anywhere\"), \"2160p\"), regexMatched(streams, \"Movies Anywhere\"))) : []",
-    "score": -3000,
+    "score": -2000,
     "enabled": true
   },
   {

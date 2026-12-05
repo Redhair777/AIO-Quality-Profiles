@@ -716,7 +716,7 @@
   },
   {
     "expression": "/*#Radarr*/ /*MA*/ queryType=='movie' ? quality(regexMatched(streams, \"Movies Anywhere\"), \"WEB-DL\") : []",
-    "score": 3000,
+    "score": 4000,
     "enabled": true
   },
   {
