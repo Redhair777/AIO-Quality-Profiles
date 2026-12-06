@@ -520,12 +520,12 @@
     "enabled": true
   },
   {
-    "expression": "/*#Radarr*/ /*Banned Dual Audio Groups*/ queryType=='movie' ? regexMatched(regexMatched(streams, \"alfaHD\", \"SiGLA\"), \"Dual Audio\") : []",
+    "expression": "/*#Radarr*/ /*Banned Dual Audio Groups*/ queryType=='movie' ? regexMatched(regexMatched(streams, \"alfaHD\", \"SiGLA\", \"FF\", \"RiPER\", \"Yatogam1\", \"C76\", \"WTV\"), \"Dual Audio\") : []",
     "score": -999999,
     "enabled": true
   },
   {
-    "expression": "/*#Sonarr*/ /*Banned Dual Audio Groups*/ queryType=='series' ? regexMatched(regexMatched(streams, \"alfaHD\", \"SiGLA\"), \"Dual Audio\") : []",
+    "expression": "/*#Sonarr*/ /*Banned Dual Audio Groups*/ queryType=='series' ? regexMatched(regexMatched(streams, \"alfaHD\", \"SiGLA\", \"FF\", \"RiPER\", \"Yatogam1\", \"C76\", \"WTV\"), \"Dual Audio\") : []",
     "score": -999999,
     "enabled": true
   },
@@ -560,12 +560,12 @@
     "enabled": true
   },
   {
-    "expression": "/*#Radarr*/ /*Banned Language Groups*/ queryType=='movie' ? regexMatched(streams, \"CYPHER\", \"TURG\", \"NIMA4K\", \"pmHD\", \"TvR\", \"tokar86a\", \"KiNGSMAN\", \"4kHdHub\", \"CPTN5DW\", \"PMI\", \"ViSTA\", \"LACTATO\", \"TOSSATO\", \"MAMA\", \"VECTOR\") : []",
+    "expression": "/*#Radarr*/ /*Banned Language Groups*/ queryType=='movie' ? regexMatched(streams, \"CYPHER\", \"TURG\", \"NIMA4K\", \"pmHD\", \"TvR\", \"tokar86a\", \"KiNGSMAN\", \"4kHdHub\", \"CPTN5DW\", \"PMI\", \"ViSTA\", \"LACTATO\", \"TOSSATO\", \"MAMA\", \"VECTOR\", \"EniaHD\", \"EXTREME\", \"OldT\", \"RK\", \"Tars\") : []",
     "score": -999999,
     "enabled": true
   },
   {
-    "expression": "/*#Sonarr*/ /*Banned Language Groups*/ queryType=='series' ? regexMatched(streams, \"CYPHER\", \"TURG\", \"NIMA4K\", \"pmHD\", \"TvR\", \"tokar86a\", \"KiNGSMAN\", \"4kHdHub\", \"CPTN5DW\", \"PMI\", \"ViSTA\", \"LACTATO\", \"TOSSATO\", \"MAMA\", \"VECTOR\") : []",
+    "expression": "/*#Sonarr*/ /*Banned Language Groups*/ queryType=='series' ? regexMatched(streams, \"CYPHER\", \"TURG\", \"NIMA4K\", \"pmHD\", \"TvR\", \"tokar86a\", \"KiNGSMAN\", \"4kHdHub\", \"CPTN5DW\", \"PMI\", \"ViSTA\", \"LACTATO\", \"TOSSATO\", \"MAMA\", \"VECTOR\", \"EniaHD\", \"EXTREME\", \"OldT\", \"RK\", \"Tars\") : []",
     "score": -999999,
     "enabled": true
   },

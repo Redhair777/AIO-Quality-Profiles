@@ -295,6 +295,11 @@
     "score": 0
   },
   {
+    "name": "C76",
+    "pattern": "/(?<=^|[\\s.-])C76\\b/i",
+    "score": 0
+  },
+  {
     "name": "CALiGARi",
     "pattern": "/(?<=^|[\\s.-])CALiGARi\\b/i",
     "score": 0
@@ -605,6 +610,11 @@
     "score": 0
   },
   {
+    "name": "EXTREME",
+    "pattern": "/(?<=^|[\\s.-])EXTREME\\b/i",
+    "score": 0
+  },
+  {
     "name": "EbP",
     "pattern": "/(?<=^|[\\s.-])EbP\\b/i",
     "score": 0
@@ -612,6 +622,11 @@
   {
     "name": "Eby",
     "pattern": "/(?<=^|[\\s.-])Eby\\b/i",
+    "score": 0
+  },
+  {
+    "name": "EniaHD",
+    "pattern": "/(?<=^|[\\s.-])EniaHD\\b/i",
     "score": 0
   },
   {
@@ -637,6 +652,11 @@
   {
     "name": "FANDANGO",
     "pattern": "/(?<=^|[\\s.-])FANDANGO\\b/i",
+    "score": 0
+  },
+  {
+    "name": "FF",
+    "pattern": "/(?<=^|[\\s.-])FF\\b/i",
     "score": 0
   },
   {
@@ -751,7 +771,7 @@
   },
   {
     "name": "German DL",
-    "pattern": "/(?=.*\\bGERMAN\\b)(?=.*\\b(?<!WEB[ ._-])[DM]L\\b).*/i",
+    "pattern": "/(?=.*\\bGERMAN\\b)(?=.*\\b((?<!WEB[ ._-])[DM]L|DUAL)\\b).*/i",
     "score": 0
   },
   {
@@ -1305,6 +1325,11 @@
     "score": 0
   },
   {
+    "name": "OldT",
+    "pattern": "/(?<=^|[\\s.-])OldT\\b/i",
+    "score": 0
+  },
+  {
     "name": "OmertaHD",
     "pattern": "/(?<=^|[\\s.-])OmertaHD\\b/i",
     "score": 0
@@ -1540,6 +1565,11 @@
     "score": 0
   },
   {
+    "name": "RK",
+    "pattern": "/(?<=^|[\\s.-])RK\\b/i",
+    "score": 0
+  },
+  {
     "name": "RO",
     "pattern": "/(?<=^|[\\s.-])RO\\b/i",
     "score": 0
@@ -1587,6 +1617,11 @@
   {
     "name": "RiCO",
     "pattern": "/(?<=^|[\\s.-])RiCO\\b/i",
+    "score": 0
+  },
+  {
+    "name": "RiPER",
+    "pattern": "/(?<=^|[\\s.-])RiPER\\b/i",
     "score": 0
   },
   {
@@ -1870,6 +1905,11 @@
     "score": 0
   },
   {
+    "name": "Tars",
+    "pattern": "/(?<=^|[\\s.-])Tars\\b/i",
+    "score": 0
+  },
+  {
     "name": "TayTO",
     "pattern": "/(?<=^|[\\s.-])TayTO\\b/i",
     "score": 0
@@ -2040,6 +2080,11 @@
     "score": 0
   },
   {
+    "name": "WTV",
+    "pattern": "/(?<=^|[\\s.-])WTV\\b/i",
+    "score": 0
+  },
+  {
     "name": "WiHD",
     "pattern": "/(?<=^|[\\s.-])WiHD\\b/i",
     "score": 0
@@ -2082,6 +2127,11 @@
   {
     "name": "YTS",
     "pattern": "/(?<=^|[\\s.-])YTS(.(AG|BZ|LT|MX))?\\b/i",
+    "score": 0
+  },
+  {
+    "name": "Yatogam1",
+    "pattern": "/(?<=^|[\\s.-])Yatogam1\\b/i",
     "score": 0
   },
   {
