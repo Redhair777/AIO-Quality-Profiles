@@ -250,6 +250,11 @@
     "score": 0
   },
   {
+    "name": "BiOMA",
+    "pattern": "/(?<=^|[\\s.-])BiOMA\\b/i",
+    "score": 0
+  },
+  {
     "name": "BiTOR",
     "pattern": "/(?<=^|[\\s.-])BiTOR\\b/i",
     "score": 0

@@ -570,12 +570,12 @@
     "enabled": true
   },
   {
-    "expression": "/*#Radarr*/ /*Banned Dual Audio Groups*/ queryType=='movie' ? regexMatched(regexMatched(streams, \"alfaHD\", \"SiGLA\", \"FF\", \"RiPER\", \"Yatogam1\", \"C76\", \"WTV\"), \"Dual Audio\") : []",
+    "expression": "/*#Radarr*/ /*Banned Dual Audio Groups*/ queryType=='movie' ? regexMatched(regexMatched(streams, \"alfaHD\", \"SiGLA\", \"FF\", \"RiPER\", \"Yatogam1\", \"C76\", \"WTV\", \"BiOMA\"), \"Dual Audio\") : []",
     "score": -999999,
     "enabled": true
   },
   {
-    "expression": "/*#Sonarr*/ /*Banned Dual Audio Groups*/ queryType=='series' ? regexMatched(regexMatched(streams, \"alfaHD\", \"SiGLA\", \"FF\", \"RiPER\", \"Yatogam1\", \"C76\", \"WTV\"), \"Dual Audio\") : []",
+    "expression": "/*#Sonarr*/ /*Banned Dual Audio Groups*/ queryType=='series' ? regexMatched(regexMatched(streams, \"alfaHD\", \"SiGLA\", \"FF\", \"RiPER\", \"Yatogam1\", \"C76\", \"WTV\", \"BiOMA\"), \"Dual Audio\") : []",
     "score": -999999,
     "enabled": true
   },
