@@ -740,6 +740,11 @@
     "score": 0
   },
   {
+    "name": "Floppy",
+    "pattern": "/(?<=^|[\\s.-])Floppy\\b/i",
+    "score": 0
+  },
+  {
     "name": "FoRM",
     "pattern": "/(?<=^|[\\s.-])FoRM\\b/i",
     "score": 0
@@ -1246,7 +1251,7 @@
   },
   {
     "name": "Movie Upscale",
-    "pattern": "/(?<=\\b[12]\\d{3}\\b).*\\b(AI(US)?[ ._-]?(Enhanced)?|Up[ ._-]?scale(d)?|Re[ ._-]?Grade(d)?|Topaz[ ._-]?Enhanced)\\b/i",
+    "pattern": "/(?<=\\b[12]\\d{3}\\b).*\\b(AI(U[SP])?[ ._-]?(Enhanced)?|Up[ ._-]?scale(d)?|Re[ ._-]?Grade(d)?|Topaz[ ._-]?Enhanced)\\b/i",
     "score": 0
   },
   {
@@ -1555,11 +1560,6 @@
     "score": 0
   },
   {
-    "name": "Precompiled-0de4732d",
-    "pattern": "/(?:(?<=^|[\\s.-])(?:AJP69|ATELiER|BSTD|Chotab|CJ|CRX|Dariush|E1|EA|E.N.D|EDPH|ESiR|EXCiSION|GALAXY|GS88|hdalx|HQMUX|KASHMiR|Kitsune|LiNG|luvBB|NiBuRu|nmd|NyHD|ORiGEN|Penumbra|playHD|Positive|PTer|RiCO|RO|rttr|SaNcTi|SiMPLE|SOP|SPHD|TBB|TDD|TnP|VLAD|W4NK3R|WiLF|xander|ZIMBO|GZ|iLoveHD|ViSUM|Softboat|Natuyuki|IMNEWHERE|LAZY|pcroland|HR|Rose3Thorn|Prestige|ENDSkY|faBR|BAT1|VD|HDmonSK|CRiME|ThD|HDL|REPTiLE|POH|UxO|SuBHD|OmertaHD|FANDANGO|NorTV|PiPicK|H@M|aNDy|HDV|HDv0T|GL|EBCP|VorteX|Krispy|Eby|ToK|PerfectionHD|OB1|ZiNC|BBW|iLL|RDK123|E76|Otaibi|JewelBox|HDxT|FTO|GR|GrapeHD|O2STK|DiRTY|WiHD|NoVA|MCR|JM|Narkyy|Aio|MGs|J2G|BNL|Kururun|ARiN|JKP|NiP|RightSIZE|Cache|CALiGARi|ShAnKs|WESTSiDE|KamiKaze|AZVD|Palm|SPEED|GutS|Ivandro|SUPER|TAiCHi|Friday|AFKI|RoJYA|Noir|M13|AMOR)\\b)/i",
-    "score": 0
-  },
-  {
     "name": "Precompiled-17ad8b37",
     "pattern": "/(?:(?<=^|[\\s.-])(?:BMF|de[42]|HDMaNiAcS|IDE|LolHD|NCmt|NTb|eXterminator)\\b)/i",
     "score": 0
@@ -1607,6 +1607,11 @@
   {
     "name": "Precompiled-c551186d",
     "pattern": "/(?:(?<=^|[\\s.-])(?:EuReKA|HANDJOB|KnG|LEGi0N|Lulz|MaG|MTeam|PTP|PuTao|Slappy|WiKi|MKu|Uld|ZAL|eckomega|CONSORTiUM|Spekt0r|SpaceHD|Gyroscope|PiG30N|SaL|Funner|CREATiVE|MySiLU|EwT|qlx|ZiGZAG)\\b)/i",
+    "score": 0
+  },
+  {
+    "name": "Precompiled-cfc21412",
+    "pattern": "/(?:(?<=^|[\\s.-])(?:AJP69|ATELiER|BSTD|Chotab|CJ|CRX|Dariush|E1|EA|E.N.D|EDPH|ESiR|EXCiSION|GALAXY|GS88|hdalx|HQMUX|KASHMiR|Kitsune|LiNG|luvBB|NiBuRu|nmd|NyHD|ORiGEN|Penumbra|playHD|Positive|PTer|RiCO|RO|rttr|SaNcTi|SiMPLE|SOP|SPHD|TBB|TDD|TnP|VLAD|W4NK3R|WiLF|xander|ZIMBO|GZ|iLoveHD|ViSUM|Softboat|Natuyuki|IMNEWHERE|LAZY|pcroland|HR|Rose3Thorn|Prestige|ENDSkY|faBR|BAT1|VD|HDmonSK|CRiME|ThD|HDL|REPTiLE|POH|UxO|SuBHD|OmertaHD|FANDANGO|NorTV|PiPicK|H@M|aNDy|HDV|HDv0T|GL|EBCP|VorteX|Krispy|Eby|ToK|PerfectionHD|OB1|ZiNC|BBW|iLL|RDK123|E76|Otaibi|JewelBox|HDxT|FTO|GR|GrapeHD|O2STK|DiRTY|WiHD|NoVA|MCR|JM|Narkyy|Aio|MGs|J2G|BNL|Kururun|ARiN|JKP|NiP|RightSIZE|Cache|CALiGARi|ShAnKs|WESTSiDE|KamiKaze|AZVD|Palm|SPEED|GutS|Ivandro|SUPER|TAiCHi|Friday|AFKI|RoJYA|Noir|M13|AMOR|Floppy)\\b)/i",
     "score": 0
   },
   {
@@ -2031,7 +2036,7 @@
   },
   {
     "name": "TV Upscale",
-    "pattern": "/(?<=\\b(?:S\\d{1,3}|\\d{3,4}p)\\b).*\\b(AI(US)?[ ._-]?(Enhanced)?|Up[ ._-]?scale(d)?|Re[ ._-]?Grade(d)?|Topaz[ ._-]?Enhanced)\\b/i",
+    "pattern": "/(?<=\\b(?:S\\d{1,3}|\\d{3,4}p)\\b).*\\b(AI(U[SP])?[ ._-]?(Enhanced)?|Up[ ._-]?scale(d)?|Re[ ._-]?Grade(d)?|Topaz[ ._-]?Enhanced)\\b/i",
     "score": 0
   },
   {
