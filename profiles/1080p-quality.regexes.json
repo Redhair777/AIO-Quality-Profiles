@@ -1445,6 +1445,11 @@
     "score": 0
   },
   {
+    "name": "Precompiled-7396d3cd",
+    "pattern": "/(?:(?<=^|[\\s.-])(?:ATELiER|BV|Chotab|de[42]|EA|EDPH|E.N.D|ESiR|FraMeSToR|GS88|HDMaNiAcS|HiP|iFT|KASHMiR|LiNG|LoRD|nmd|NyHD|ORiGEN|playHD|RiCO|RO|rttr|SaNcTi|SPHD|TnP|W4NK3R|WiLF|WMING|ZIMBO|IMNEWHERE|LAZY|ENDSkY|BAT1|CRiME|HDL|REPTiLE|SuBHD|OmertaHD|SillyBird|FANDANGO|NorTV|iNFLiKTED|PiPicK|MDR|HDV|HDv0T|Krispy|Eby|ToK|PerfectionHD|OB1|ZiNC|BBW|iLL|RDK123|E76|JewelBox|HDxT|FTO|IMF|GrapeHD|O2STK|DiRTY|WiHD|NoVA|MCR|Narkyy|Kururun|ARiN|JKP|NiP|Cache|CALiGARi|greenHD|Moshy|ShAnKs|WESTSiDE|KamiKaze|AZVD|SPEED|GutS|Ivandro|TAiCHi|Friday|AFKI|Noir|Floppy)\\b)/i",
+    "score": 0
+  },
+  {
     "name": "Precompiled-7cd8facc",
     "pattern": "/(?:(?<=^|[\\s.-])(?:ASD87|BRUTE|CHD|EuReKA|GALVANiZE|HaB|HANDJOB|iON|j3rico|KnG|LEGi0N|Lulz|MaG|MTeam|P0W4HD|PTP|PuTao|ROCiNANTE|Slappy|WiKi|WiLDCAT|CART|BakedFEL|ORBiT|BTN|FraMeSToR|MKu|Uld|ZAL|eckomega|CONSORTiUM|HDC|Spekt0r|Seal|SpaceHD|GOLIATN|Gyroscope|147|PiG30N|SaL|Funner|PiMP|XFR|PriMeHD|CREATiVE|aBa|cFc|Baer|MySiLU|EwT|G4MBiT|qlx|ZiGZAG|PLAN9)\\b)/i",
     "score": 0
@@ -1462,11 +1467,6 @@
   {
     "name": "Precompiled-a5b20dc3",
     "pattern": "/(?:(?<=^|[\\s.-])(?:c0kE|CtrlHD|D-Z0N3|EbP|Geek|HiFi|LoRD|VietHD|ZQ|TayTO|0BSiDiAN)\\b)/i",
-    "score": 0
-  },
-  {
-    "name": "Precompiled-bd3947c1",
-    "pattern": "/(?:(?<=^|[\\s.-])(?:ATELiER|BV|Chotab|de[42]|EA|EDPH|E.N.D|ESiR|FraMeSToR|GS88|HDMaNiAcS|HiP|iFT|KASHMiR|LiNG|LoRD|nmd|NyHD|ORiGEN|playHD|RiCO|RO|rttr|SaNcTi|SPHD|TnP|W4NK3R|WiLF|WMING|ZIMBO|IMNEWHERE|LAZY|ENDSkY|BAT1|CRiME|HDL|REPTiLE|SuBHD|OmertaHD|SillyBird|FANDANGO|NorTV|iNFLiKTED|PiPicK|MDR|HDV|HDv0T|Krispy|Eby|ToK|PerfectionHD|OB1|ZiNC|BBW|iLL|RDK123|E76|JewelBox|HDxT|FTO|IMF|GrapeHD|O2STK|DiRTY|WiHD|NoVA|MCR|Narkyy|Kururun|ARiN|JKP|NiP|Cache|CALiGARi|greenHD|Moshy|ShAnKs|WESTSiDE|KamiKaze|AZVD|SPEED|GutS|Ivandro|TAiCHi|Friday|AFKI|Noir)\\b)/i",
     "score": 0
   },
   {
