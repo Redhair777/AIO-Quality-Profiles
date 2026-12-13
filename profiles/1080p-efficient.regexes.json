@@ -1150,6 +1150,11 @@
     "score": 0
   },
   {
+    "name": "MHYSA",
+    "pattern": "/(?<=^|[\\s.-])MHYSA\\b/i",
+    "score": 0
+  },
+  {
     "name": "MKu",
     "pattern": "/(?<=^|[\\s.-])MKu\\b/i",
     "score": 0

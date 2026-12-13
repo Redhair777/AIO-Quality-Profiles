@@ -876,7 +876,7 @@
   },
   {
     "expression": "/*#Sonarr*/ /*SDTV*/ queryType=='series' ? quality(negate(resolution(negate(resolution(negate(resolution(streams, \"1080p\"), streams), \"720p\"), negate(resolution(streams, \"1080p\"), streams)), \"2160p\"), negate(resolution(negate(resolution(streams, \"1080p\"), streams), \"720p\"), negate(resolution(streams, \"1080p\"), streams))), \"HDTV\") : []",
-    "score": 200000,
+    "score": 20000,
     "enabled": true
   },
   {
