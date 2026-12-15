@@ -331,7 +331,7 @@
   },
   {
     "expression": "/*#Radarr*/ /*720p WEBRip*/ queryType=='movie' ? quality(resolution(streams, \"720p\"), \"WEBRip\") : []",
-    "score": 541000,
+    "score": 542000,
     "enabled": true
   },
   {
@@ -400,7 +400,7 @@
     "enabled": true
   },
   {
-    "expression": "/*#Radarr*/ /*B&W*/ queryType=='movie' ? regexMatched(streams, \"Black & White\", \"Monochrome\", \"Noir Color\", \"Shush Cut\", \"Color\", \"Grayscale\", \"Darkness & Light\") : []",
+    "expression": "/*#Radarr*/ /*B&W*/ queryType=='movie' ? merge(regexMatched(negate(regexMatched(streams, \"Noir\"), streams), \"Black & White\"), regexMatched(negate(regexMatched(streams, \"Noir\"), streams), \"Monochrome\"), regexMatched(negate(regexMatched(streams, \"Noir\"), streams), \"Noir Color\"), regexMatched(negate(regexMatched(streams, \"Noir\"), streams), \"Shush Cut\"), regexMatched(negate(regexMatched(streams, \"Noir\"), streams), \"Color\"), regexMatched(negate(regexMatched(streams, \"Noir\"), streams), \"Grayscale\"), regexMatched(negate(regexMatched(streams, \"Noir\"), streams), \"Darkness & Light\")) : []",
     "score": -999999,
     "enabled": true
   },
@@ -1015,12 +1015,12 @@
     "enabled": true
   },
   {
-    "expression": "/*#Radarr*/ /*WEB-DL Tier 3*/ queryType=='movie' ? quality(regexMatched(streams, \"ABM\", \"AJP69\", \"BLUTONiUM\", \"BTW\", \"CasStudio\", \"Cinefeel\", \"CRFW\", \"CtrlHD\", \"KHN\", \"KiNGS\", \"LAZY\", \"monkee\", \"MZABI\", \"NOSiViD\", \"NPMS\", \"NTG\", \"QOQ\", \"SA89\", \"SbR\", \"SMURF\", \"TeamSyndicate\", \"TOMMY\", \"TVSmash\", \"WELP\", \"XEBEC\", \"ZoroSenpai\", \"MADSKY\", \"SWEY\", \"CHORTLE\", \"ALLEYESONME\", \"FIEND\"), \"WEB-DL\") : []",
+    "expression": "/*#Radarr*/ /*WEB-DL Tier 3*/ queryType=='movie' ? quality(regexMatched(streams, \"ABM\", \"AJP69\", \"BLUTONiUM\", \"BTW\", \"CasStudio\", \"Cinefeel\", \"CRFW\", \"CtrlHD\", \"KHN\", \"KiNGS\", \"LAZY\", \"monkee\", \"MZABI\", \"NOSiViD\", \"NPMS\", \"NTG\", \"QOQ\", \"SA89\", \"SbR\", \"SMURF\", \"TeamSyndicate\", \"TOMMY\", \"TVSmash\", \"WELP\", \"XEBEC\", \"ZoroSenpai\", \"MADSKY\", \"SWEY\", \"CHORTLE\", \"ALLEYESONME\", \"FIEND\", \"TheDutch\"), \"WEB-DL\") : []",
     "score": 60,
     "enabled": true
   },
   {
-    "expression": "/*#Sonarr*/ /*WEB-DL Tier 3*/ queryType=='series' ? quality(regexMatched(streams, \"ABM\", \"AJP69\", \"BLUTONiUM\", \"BTW\", \"CasStudio\", \"Cinefeel\", \"CRFW\", \"CtrlHD\", \"KHN\", \"KiNGS\", \"LAZY\", \"monkee\", \"MZABI\", \"NOSiViD\", \"NPMS\", \"NTG\", \"QOQ\", \"SA89\", \"SbR\", \"SMURF\", \"TeamSyndicate\", \"TOMMY\", \"TVSmash\", \"WELP\", \"XEBEC\", \"ZoroSenpai\", \"MADSKY\", \"SWEY\", \"CHORTLE\", \"ALLEYESONME\", \"FIEND\"), \"WEB-DL\") : []",
+    "expression": "/*#Sonarr*/ /*WEB-DL Tier 3*/ queryType=='series' ? quality(regexMatched(streams, \"ABM\", \"AJP69\", \"BLUTONiUM\", \"BTW\", \"CasStudio\", \"Cinefeel\", \"CRFW\", \"CtrlHD\", \"KHN\", \"KiNGS\", \"LAZY\", \"monkee\", \"MZABI\", \"NOSiViD\", \"NPMS\", \"NTG\", \"QOQ\", \"SA89\", \"SbR\", \"SMURF\", \"TeamSyndicate\", \"TOMMY\", \"TVSmash\", \"WELP\", \"XEBEC\", \"ZoroSenpai\", \"MADSKY\", \"SWEY\", \"CHORTLE\", \"ALLEYESONME\", \"FIEND\", \"TheDutch\"), \"WEB-DL\") : []",
     "score": 60,
     "enabled": true
   },

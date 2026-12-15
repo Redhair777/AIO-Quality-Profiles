@@ -1,7 +1,7 @@
 [
   {
     "expression": "/*#Radarr*/ /*1080p Balanced Tier 1*/ queryType=='movie' ? quality(resolution(regexMatched(streams, \"hallowed\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
-    "score": 181000,
+    "score": 861000,
     "enabled": true
   },
   {
@@ -11,7 +11,7 @@
   },
   {
     "expression": "/*#Radarr*/ /*1080p Balanced Tier 2*/ queryType=='movie' ? quality(resolution(regexMatched(streams, \"BHDStudio\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
-    "score": 180000,
+    "score": 860000,
     "enabled": true
   },
   {
@@ -20,87 +20,82 @@
     "enabled": true
   },
   {
-    "expression": "/*#Radarr*/ /*1080p Bluray (Efficient)*/ queryType=='movie' ? quality(resolution(regexMatched(streams, \"AVC\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
-    "score": 700000,
-    "enabled": true
-  },
-  {
-    "expression": "/*#Radarr*/ /*1080p Bluray HEVC Tier 1*/ queryType=='movie' ? quality(resolution(regexMatched(regexMatched(streams, \"HONE\"), \"x265\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
-    "score": 960000,
-    "enabled": true
-  },
-  {
-    "expression": "/*#Sonarr*/ /*1080p Bluray HEVC Tier 1*/ queryType=='series' ? quality(resolution(regexMatched(regexMatched(streams, \"HONE\"), \"x265\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
+    "expression": "/*#Radarr*/ /*1080p Bluray HEVC Tier 1*/ queryType=='movie' ? quality(resolution(regexMatched(regexMatched(streams, \"HONE\"), \"HEVC\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
     "score": 940000,
     "enabled": true
   },
   {
-    "expression": "/*#Radarr*/ /*1080p Efficient Movie Bluray Tier 1*/ queryType=='movie' ? quality(resolution(negate(regexMatched(regexMatched(streams, \"NAN0\", \"QxR\", \"SQS\", \"TAoE\"), \"HONE\"), regexMatched(regexMatched(streams, \"NAN0\", \"QxR\", \"SQS\", \"TAoE\"), \"x265\")), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
-    "score": 923000,
+    "expression": "/*#Sonarr*/ /*1080p Bluray HEVC Tier 1*/ queryType=='series' ? quality(resolution(regexMatched(regexMatched(streams, \"HONE\"), \"HEVC\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
+    "score": 940000,
     "enabled": true
   },
   {
-    "expression": "/*#Radarr*/ /*1080p Efficient Movie Bluray Tier 2*/ queryType=='movie' ? quality(resolution(negate(regexMatched(regexMatched(streams, \"DarQ\", \"Honeyvera\", \"LSt\", \"MNHD\", \"SARTRE\", \"Vialle\"), \"HONE\"), regexMatched(regexMatched(streams, \"DarQ\", \"Honeyvera\", \"LSt\", \"MNHD\", \"SARTRE\", \"Vialle\"), \"x265\")), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
-    "score": 922000,
+    "expression": "/*#Radarr*/ /*1080p Efficient Movie Bluray Tier 1*/ queryType=='movie' ? quality(resolution(regexMatched(negate(regexMatched(streams, \"HONE\"), regexMatched(streams, \"NAN0\", \"QxR\", \"SQS\", \"TAoE\")), \"HEVC\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
+    "score": 903000,
     "enabled": true
   },
   {
-    "expression": "/*#Radarr*/ /*1080p Efficient Movie Bluray Tier 3*/ queryType=='movie' ? quality(resolution(regexMatched(regexMatched(streams, \"dkore\", \"GRiMM\", \"TimeDistortion\"), \"x265\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
-    "score": 921000,
+    "expression": "/*#Radarr*/ /*1080p Efficient Movie Bluray Tier 2*/ queryType=='movie' ? quality(resolution(regexMatched(negate(regexMatched(streams, \"HONE\"), regexMatched(streams, \"DarQ\", \"Honeyvera\", \"LSt\", \"MNHD\", \"SARTRE\", \"Vialle\")), \"HEVC\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
+    "score": 902000,
     "enabled": true
   },
   {
-    "expression": "/*#Radarr*/ /*1080p Efficient Movie Bluray Tier 4*/ queryType=='movie' ? quality(resolution(regexMatched(regexMatched(streams, \"bluegreeen\", \"Chivaman\", \"edge2020\", \"noxxus\", \"R1GY3B\", \"Ralphy\", \"ToNaTo\", \"Vyndros\", \"YELLO\"), \"x265\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
-    "score": 920000,
+    "expression": "/*#Radarr*/ /*1080p Efficient Movie Bluray Tier 3*/ queryType=='movie' ? quality(resolution(regexMatched(regexMatched(streams, \"dkore\", \"GRiMM\", \"TimeDistortion\"), \"HEVC\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
+    "score": 901000,
+    "enabled": true
+  },
+  {
+    "expression": "/*#Radarr*/ /*1080p Efficient Movie Bluray Tier 4*/ queryType=='movie' ? quality(resolution(regexMatched(regexMatched(streams, \"bluegreeen\", \"Chivaman\", \"edge2020\", \"noxxus\", \"R1GY3B\", \"Ralphy\", \"ToNaTo\", \"Vyndros\", \"YELLO\"), \"HEVC\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
+    "score": 900000,
     "enabled": true
   },
   {
     "expression": "/*#Radarr*/ /*1080p Efficient Movie WEB Tier 1*/ queryType=='movie' ? merge(quality(resolution(negate(regexMatched(regexMatched(streams, \"QxR\", \"TAoE\"), \"HONE\"), regexMatched(regexMatched(streams, \"QxR\", \"TAoE\"), \"HEVC\")), \"1080p\"), \"WEB-DL\"), quality(resolution(negate(regexMatched(regexMatched(streams, \"QxR\", \"TAoE\"), \"HONE\"), regexMatched(regexMatched(streams, \"QxR\", \"TAoE\"), \"HEVC\")), \"1080p\"), \"WEBRip\")) : []",
-    "score": 903000,
+    "score": 883000,
     "enabled": true
   },
   {
     "expression": "/*#Radarr*/ /*1080p Efficient Movie WEB Tier 2*/ queryType=='movie' ? merge(quality(resolution(negate(regexMatched(regexMatched(streams, \"DarQ\", \"dkore\", \"LSt\", \"SQS\", \"TimeDistortion\"), \"HONE\"), regexMatched(regexMatched(streams, \"DarQ\", \"dkore\", \"LSt\", \"SQS\", \"TimeDistortion\"), \"HEVC\")), \"1080p\"), \"WEB-DL\"), quality(resolution(negate(regexMatched(regexMatched(streams, \"DarQ\", \"dkore\", \"LSt\", \"SQS\", \"TimeDistortion\"), \"HONE\"), regexMatched(regexMatched(streams, \"DarQ\", \"dkore\", \"LSt\", \"SQS\", \"TimeDistortion\"), \"HEVC\")), \"1080p\"), \"WEBRip\")) : []",
-    "score": 902000,
+    "score": 882000,
     "enabled": true
   },
   {
     "expression": "/*#Radarr*/ /*1080p Efficient Movie WEB Tier 3*/ queryType=='movie' ? merge(quality(resolution(regexMatched(regexMatched(streams, \"edge2020\", \"R1GY3B\", \"ToNaTo\", \"Vyndros\"), \"HEVC\"), \"1080p\"), \"WEB-DL\"), quality(resolution(regexMatched(regexMatched(streams, \"edge2020\", \"R1GY3B\", \"ToNaTo\", \"Vyndros\"), \"HEVC\"), \"1080p\"), \"WEBRip\")) : []",
-    "score": 901000,
+    "score": 881000,
     "enabled": true
   },
   {
     "expression": "/*#Radarr*/ /*1080p Efficient Movie WEB Tier 4*/ queryType=='movie' ? merge(quality(resolution(regexMatched(regexMatched(streams, \"noxxus\", \"SARTRE\", \"Ralphy\", \"YELLO\"), \"HEVC\"), \"1080p\"), \"WEB-DL\"), quality(resolution(regexMatched(regexMatched(streams, \"noxxus\", \"SARTRE\", \"Ralphy\", \"YELLO\"), \"HEVC\"), \"1080p\"), \"WEBRip\")) : []",
-    "score": 900000,
+    "score": 880000,
     "enabled": true
   },
   {
-    "expression": "/*#Sonarr*/ /*1080p Efficient TV Bluray Tier 1*/ queryType=='series' ? quality(resolution(negate(regexMatched(regexMatched(streams, \"NAN0\", \"QxR\", \"TAoE\", \"Vialle\"), \"HONE\"), regexMatched(regexMatched(streams, \"NAN0\", \"QxR\", \"TAoE\", \"Vialle\"), \"x265\")), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
+    "expression": "/*#Sonarr*/ /*1080p Efficient TV Bluray Tier 1*/ queryType=='series' ? quality(resolution(regexMatched(negate(regexMatched(streams, \"HONE\"), regexMatched(streams, \"NAN0\", \"QxR\", \"TAoE\", \"Vialle\")), \"HEVC\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
     "score": 904000,
     "enabled": true
   },
   {
-    "expression": "/*#Sonarr*/ /*1080p Efficient TV Bluray Tier 2*/ queryType=='series' ? quality(resolution(negate(regexMatched(regexMatched(streams, \"DarQ\", \"dkore\", \"GRiMM\", \"MNHD\"), \"HONE\"), regexMatched(regexMatched(streams, \"DarQ\", \"dkore\", \"GRiMM\", \"MNHD\"), \"x265\")), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
+    "expression": "/*#Sonarr*/ /*1080p Efficient TV Bluray Tier 2*/ queryType=='series' ? quality(resolution(regexMatched(negate(regexMatched(streams, \"HONE\"), regexMatched(streams, \"DarQ\", \"dkore\", \"GRiMM\", \"MNHD\")), \"HEVC\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
     "score": 903000,
     "enabled": true
   },
   {
-    "expression": "/*#Sonarr*/ /*1080p Efficient TV Bluray Tier 3*/ queryType=='series' ? quality(resolution(regexMatched(regexMatched(streams, \"LSt\"), \"x265\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
+    "expression": "/*#Sonarr*/ /*1080p Efficient TV Bluray Tier 3*/ queryType=='series' ? quality(resolution(regexMatched(regexMatched(streams, \"LSt\"), \"HEVC\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
     "score": 902000,
     "enabled": true
   },
   {
-    "expression": "/*#Sonarr*/ /*1080p Efficient TV Bluray Tier 4*/ queryType=='series' ? quality(resolution(regexMatched(regexMatched(streams, \"bluegreeen\", \"cXcY\", \"edge2020\", \"R1GY3B\", \"Ralphy\", \"TimeDistortion\", \"ToNaTo\", \"YELLO\"), \"x265\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
+    "expression": "/*#Sonarr*/ /*1080p Efficient TV Bluray Tier 4*/ queryType=='series' ? quality(resolution(regexMatched(regexMatched(streams, \"bluegreeen\", \"cXcY\", \"edge2020\", \"R1GY3B\", \"Ralphy\", \"TimeDistortion\", \"ToNaTo\", \"YELLO\"), \"HEVC\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
     "score": 901000,
     "enabled": true
   },
   {
-    "expression": "/*#Sonarr*/ /*1080p Efficient TV Bluray Tier 5*/ queryType=='series' ? quality(resolution(regexMatched(regexMatched(streams, \"Vyndros\"), \"x265\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
+    "expression": "/*#Sonarr*/ /*1080p Efficient TV Bluray Tier 5*/ queryType=='series' ? quality(resolution(regexMatched(regexMatched(streams, \"Vyndros\"), \"HEVC\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
     "score": 900000,
     "enabled": true
   },
   {
-    "expression": "/*#Sonarr*/ /*1080p Efficient TV Bluray Tier 6*/ queryType=='series' ? quality(resolution(regexMatched(regexMatched(streams, \"iVy\", \"KONTRAST\", \"PHOCiS\", \"YAWNiX\"), \"x265\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
+    "expression": "/*#Sonarr*/ /*1080p Efficient TV Bluray Tier 6*/ queryType=='series' ? quality(resolution(regexMatched(regexMatched(streams, \"iVy\", \"KONTRAST\", \"PHOCiS\", \"YAWNiX\"), \"HEVC\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
     "score": 881000,
     "enabled": true
   },
@@ -170,48 +165,18 @@
     "enabled": true
   },
   {
-    "expression": "/*#Radarr*/ /*1080p Quality Tier 1 (Efficient)*/ queryType=='movie' ? merge(quality(resolution(regexMatched(negate(regexMatched(streams, \"Remux\"), regexMatched(streams, \"DON\", \"REBORN\", \"SA89\", \"SoLaR\", \"TeamSyndicate\", \"ZoroSenpai\", \"coffee\")), \"AVC\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\"), quality(resolution(regexMatched(negate(regexMatched(streams, \"Remux\"), regexMatched(streams, \"DON\", \"REBORN\", \"SA89\", \"SoLaR\", \"TeamSyndicate\", \"ZoroSenpai\", \"coffee\")), \"AVC\"), \"1080p\"), \"WEBRip\")) : []",
-    "score": 165000,
+    "expression": "/*#Radarr*/ /*1080p WEB-DL (Efficient)*/ queryType=='movie' ? quality(resolution(negate(regexMatched(streams, \"ProRes\", \"HEVC\"), streams), \"1080p\"), \"WEB-DL\") : []",
+    "score": 860000,
     "enabled": true
   },
   {
-    "expression": "/*#Radarr*/ /*1080p Quality Tier 2 (Efficient)*/ queryType=='movie' ? merge(quality(resolution(regexMatched(negate(regexMatched(streams, \"Remux\"), regexMatched(streams, \"CtrlHD\", \"D-Z0N3\", \"EbP\", \"Geek\", \"HiFi\", \"LoRD\", \"VietHD\", \"ZQ\", \"c0kE\", \"TayTO\", \"0BSiDiAN\")), \"AVC\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\"), quality(resolution(regexMatched(negate(regexMatched(streams, \"Remux\"), regexMatched(streams, \"CtrlHD\", \"D-Z0N3\", \"EbP\", \"Geek\", \"HiFi\", \"LoRD\", \"VietHD\", \"ZQ\", \"c0kE\", \"TayTO\", \"0BSiDiAN\")), \"AVC\"), \"1080p\"), \"WEBRip\")) : []",
-    "score": 164000,
-    "enabled": true
-  },
-  {
-    "expression": "/*#Radarr*/ /*1080p Quality Tier 3 (Efficient)*/ queryType=='movie' ? merge(quality(resolution(regexMatched(negate(regexMatched(streams, \"Remux\"), regexMatched(streams, \"BV\", \"CRiSC\", \"FoRM\", \"HiDt\", \"HiP\", \"SbR\", \"WMING\", \"decibeL\", \"iFT\", \"Skazhutin\")), \"AVC\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\"), quality(resolution(regexMatched(negate(regexMatched(streams, \"Remux\"), regexMatched(streams, \"BV\", \"CRiSC\", \"FoRM\", \"HiDt\", \"HiP\", \"SbR\", \"WMING\", \"decibeL\", \"iFT\", \"Skazhutin\")), \"AVC\"), \"1080p\"), \"WEBRip\")) : []",
-    "score": 163000,
-    "enabled": true
-  },
-  {
-    "expression": "/*#Radarr*/ /*1080p Quality Tier 4 (Efficient)*/ queryType=='movie' ? merge(quality(resolution(regexMatched(negate(regexMatched(streams, \"Remux\"), regexMatched(streams, \"BMF\", \"IDE\", \"LolHD\", \"NCmt\", \"NTb\", \"de[42]\", \"eXterminator\")), \"AVC\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\"), quality(resolution(regexMatched(negate(regexMatched(streams, \"Remux\"), regexMatched(streams, \"BMF\", \"IDE\", \"LolHD\", \"NCmt\", \"NTb\", \"de[42]\", \"eXterminator\")), \"AVC\"), \"1080p\"), \"WEBRip\")) : []",
-    "score": 162000,
-    "enabled": true
-  },
-  {
-    "expression": "/*#Radarr*/ /*1080p Quality Tier 5 (Efficient)*/ queryType=='movie' ? merge(quality(resolution(regexMatched(negate(regexMatched(streams, \"Remux\"), regexMatched(streams, \"AJP69\", \"ATELiER\", \"BSTD\", \"CJ\", \"CRX\", \"Chotab\", \"Dariush\", \"E.N.D\", \"E1\", \"EA\", \"EDPH\", \"ESiR\", \"EXCiSION\", \"GALAXY\", \"GS88\", \"GZ\", \"HQMUX\", \"HR\", \"IMNEWHERE\", \"KASHMiR\", \"LAZY\", \"LiNG\", \"Natuyuki\", \"NiBuRu\", \"NyHD\", \"ORiGEN\", \"PTer\", \"Penumbra\", \"Positive\", \"Prestige\", \"RO\", \"RiCO\", \"Rose3Thorn\", \"SOP\", \"SPHD\", \"SaNcTi\", \"SiMPLE\", \"Softboat\", \"TBB\", \"TDD\", \"TnP\", \"VLAD\", \"ViSUM\", \"W4NK3R\", \"WiLF\", \"ZIMBO\", \"hdalx\", \"iLoveHD\", \"luvBB\", \"nmd\", \"pcroland\", \"playHD\", \"rttr\", \"xander\", \"ENDSkY\", \"faBR\", \"BAT1\", \"ThD\", \"REPTiLE\", \"SuBHD\", \"OmertaHD\", \"FANDANGO\", \"NorTV\", \"PiPicK\", \"H@M\", \"aNDy\", \"HDV\", \"HDv0T\", \"GL\", \"EBCP\", \"VorteX\", \"Krispy\", \"Eby\", \"ToK\", \"PerfectionHD\", \"RDK123\", \"E76\", \"Otaibi\", \"JewelBox\", \"HDxT\", \"FTO\", \"GR\", \"GrapeHD\", \"O2STK\", \"DiRTY\", \"WiHD\", \"NoVA\", \"MCR\", \"JM\", \"CRiME\", \"HDmonSK\", \"iLL\", \"OB1\", \"POH\", \"UxO\", \"VD\", \"ZiNC\", \"BBW\", \"Aio\", \"MGs\", \"J2G\", \"BNL\", \"Kururun\", \"ARiN\", \"JKP\", \"NiP\", \"RightSIZE\", \"Cache\", \"CALiGARi\", \"ShAnKs\", \"WESTSiDE\", \"KamiKaze\", \"AZVD\", \"Palm\", \"SPEED\", \"GutS\", \"Ivandro\", \"SUPER\", \"TAiCHi\", \"Friday\", \"AFKI\", \"Noir\", \"M13\", \"AMOR\", \"Floppy\", \"MHYSA\", \"HDMaNiAcS\")), \"AVC\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\"), quality(resolution(regexMatched(negate(regexMatched(streams, \"Remux\"), regexMatched(streams, \"AJP69\", \"ATELiER\", \"BSTD\", \"CJ\", \"CRX\", \"Chotab\", \"Dariush\", \"E.N.D\", \"E1\", \"EA\", \"EDPH\", \"ESiR\", \"EXCiSION\", \"GALAXY\", \"GS88\", \"GZ\", \"HQMUX\", \"HR\", \"IMNEWHERE\", \"KASHMiR\", \"LAZY\", \"LiNG\", \"Natuyuki\", \"NiBuRu\", \"NyHD\", \"ORiGEN\", \"PTer\", \"Penumbra\", \"Positive\", \"Prestige\", \"RO\", \"RiCO\", \"Rose3Thorn\", \"SOP\", \"SPHD\", \"SaNcTi\", \"SiMPLE\", \"Softboat\", \"TBB\", \"TDD\", \"TnP\", \"VLAD\", \"ViSUM\", \"W4NK3R\", \"WiLF\", \"ZIMBO\", \"hdalx\", \"iLoveHD\", \"luvBB\", \"nmd\", \"pcroland\", \"playHD\", \"rttr\", \"xander\", \"ENDSkY\", \"faBR\", \"BAT1\", \"ThD\", \"REPTiLE\", \"SuBHD\", \"OmertaHD\", \"FANDANGO\", \"NorTV\", \"PiPicK\", \"H@M\", \"aNDy\", \"HDV\", \"HDv0T\", \"GL\", \"EBCP\", \"VorteX\", \"Krispy\", \"Eby\", \"ToK\", \"PerfectionHD\", \"RDK123\", \"E76\", \"Otaibi\", \"JewelBox\", \"HDxT\", \"FTO\", \"GR\", \"GrapeHD\", \"O2STK\", \"DiRTY\", \"WiHD\", \"NoVA\", \"MCR\", \"JM\", \"CRiME\", \"HDmonSK\", \"iLL\", \"OB1\", \"POH\", \"UxO\", \"VD\", \"ZiNC\", \"BBW\", \"Aio\", \"MGs\", \"J2G\", \"BNL\", \"Kururun\", \"ARiN\", \"JKP\", \"NiP\", \"RightSIZE\", \"Cache\", \"CALiGARi\", \"ShAnKs\", \"WESTSiDE\", \"KamiKaze\", \"AZVD\", \"Palm\", \"SPEED\", \"GutS\", \"Ivandro\", \"SUPER\", \"TAiCHi\", \"Friday\", \"AFKI\", \"Noir\", \"M13\", \"AMOR\", \"Floppy\", \"MHYSA\", \"HDMaNiAcS\")), \"AVC\"), \"1080p\"), \"WEBRip\")) : []",
-    "score": 161000,
-    "enabled": true
-  },
-  {
-    "expression": "/*#Radarr*/ /*1080p Quality Tier 6 (Efficient)*/ queryType=='movie' ? merge(quality(resolution(regexMatched(negate(regexMatched(streams, \"Remux\"), regexMatched(streams, \"ASD87\", \"BRUTE\", \"BakedFEL\", \"CART\", \"CHD\", \"EuReKA\", \"GALVANiZE\", \"HANDJOB\", \"HDC\", \"HaB\", \"KnG\", \"LEGi0N\", \"Lulz\", \"MTeam\", \"MaG\", \"ORBiT\", \"P0W4HD\", \"PTP\", \"PuTao\", \"ROCiNANTE\", \"Slappy\", \"WiKi\", \"WiLDCAT\", \"iON\", \"j3rico\", \"BTN\", \"FraMeSToR\", \"MKu\", \"Uld\", \"ZAL\", \"eckomega\", \"CONSORTiUM\", \"Spekt0r\", \"Seal\", \"SpaceHD\", \"GOLIATN\", \"Gyroscope\", \"147\", \"PiG30N\", \"SaL\", \"Funner\", \"PriMeHD\", \"PiMP\", \"XFR\", \"CREATiVE\", \"aBa\", \"cFc\", \"Baer\", \"MySiLU\", \"EwT\", \"G4MBiT\", \"qlx\", \"ZiGZAG\", \"PLAN9\", \"Kitsune\", \"HDL\")), \"AVC\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\"), quality(resolution(regexMatched(negate(regexMatched(streams, \"Remux\"), regexMatched(streams, \"ASD87\", \"BRUTE\", \"BakedFEL\", \"CART\", \"CHD\", \"EuReKA\", \"GALVANiZE\", \"HANDJOB\", \"HDC\", \"HaB\", \"KnG\", \"LEGi0N\", \"Lulz\", \"MTeam\", \"MaG\", \"ORBiT\", \"P0W4HD\", \"PTP\", \"PuTao\", \"ROCiNANTE\", \"Slappy\", \"WiKi\", \"WiLDCAT\", \"iON\", \"j3rico\", \"BTN\", \"FraMeSToR\", \"MKu\", \"Uld\", \"ZAL\", \"eckomega\", \"CONSORTiUM\", \"Spekt0r\", \"Seal\", \"SpaceHD\", \"GOLIATN\", \"Gyroscope\", \"147\", \"PiG30N\", \"SaL\", \"Funner\", \"PriMeHD\", \"PiMP\", \"XFR\", \"CREATiVE\", \"aBa\", \"cFc\", \"Baer\", \"MySiLU\", \"EwT\", \"G4MBiT\", \"qlx\", \"ZiGZAG\", \"PLAN9\", \"Kitsune\", \"HDL\")), \"AVC\"), \"1080p\"), \"WEBRip\")) : []",
-    "score": 160000,
-    "enabled": true
-  },
-  {
-    "expression": "/*#Radarr*/ /*1080p WEB-DL (Efficient)*/ queryType=='movie' ? quality(resolution(negate(regexMatched(streams, \"ProRes\"), regexMatched(streams, \"AVC\")), \"1080p\"), \"WEB-DL\") : []",
-    "score": 880000,
-    "enabled": true
-  },
-  {
-    "expression": "/*#Sonarr*/ /*1080p WEB-DL (Efficient)*/ queryType=='series' ? quality(resolution(negate(regexMatched(streams, \"ProRes\"), regexMatched(streams, \"AVC\")), \"1080p\"), \"WEB-DL\") : []",
+    "expression": "/*#Sonarr*/ /*1080p WEB-DL (Efficient)*/ queryType=='series' ? quality(resolution(negate(regexMatched(streams, \"ProRes\", \"HEVC\"), streams), \"1080p\"), \"WEB-DL\") : []",
     "score": 860000,
     "enabled": true
   },
   {
     "expression": "/*#Radarr*/ /*1080p WEB-DL HEVC (HDR)*/ queryType=='movie' ? quality(resolution(negate(regexMatched(regexMatched(regexMatched(streams, \"BYNDR\", \"CMRG\", \"DUSKLiGHT\", \"FLUX\", \"HHWEB\", \"HONE\", \"Kitsune\", \"MZABI\", \"NTb\", \"SMURF\", \"TEPES\", \"XEBEC\", \"playWEB\"), \"Basic HDR Formats\"), \"Weasley\"), regexMatched(regexMatched(regexMatched(streams, \"BYNDR\", \"CMRG\", \"DUSKLiGHT\", \"FLUX\", \"HHWEB\", \"HONE\", \"Kitsune\", \"MZABI\", \"NTb\", \"SMURF\", \"TEPES\", \"XEBEC\", \"playWEB\"), \"Basic HDR Formats\"), \"HEVC\")), \"1080p\"), \"WEB-DL\") : []",
-    "score": 940000,
+    "score": 920000,
     "enabled": true
   },
   {
@@ -221,7 +186,7 @@
   },
   {
     "expression": "/*#Radarr*/ /*1080p WEB-DL HEVC (SDR)*/ queryType=='movie' ? quality(resolution(negate(regexMatched(negate(regexMatched(streams, \"Weasley\"), regexMatched(streams, \"BYNDR\", \"CMRG\", \"FLUX\", \"HHWEB\", \"HONE\", \"Kitsune\", \"NTb\", \"playWEB\", \"SMURF\", \"TEPES\", \"XEBEC\", \"DUSKLiGHT\")), \"Basic HDR Formats\"), regexMatched(negate(regexMatched(streams, \"Weasley\"), regexMatched(streams, \"BYNDR\", \"CMRG\", \"FLUX\", \"HHWEB\", \"HONE\", \"Kitsune\", \"NTb\", \"playWEB\", \"SMURF\", \"TEPES\", \"XEBEC\", \"DUSKLiGHT\")), \"HEVC\")), \"1080p\"), \"WEB-DL\") : []",
-    "score": 940000,
+    "score": 920000,
     "enabled": true
   },
   {
@@ -491,7 +456,7 @@
   },
   {
     "expression": "/*#Radarr*/ /*720p WEBRip*/ queryType=='movie' ? quality(resolution(streams, \"720p\"), \"WEBRip\") : []",
-    "score": 541000,
+    "score": 542000,
     "enabled": true
   },
   {
@@ -560,7 +525,7 @@
     "enabled": true
   },
   {
-    "expression": "/*#Radarr*/ /*B&W*/ queryType=='movie' ? regexMatched(streams, \"Black & White\", \"Monochrome\", \"Noir Color\", \"Shush Cut\", \"Color\", \"Grayscale\", \"Darkness & Light\") : []",
+    "expression": "/*#Radarr*/ /*B&W*/ queryType=='movie' ? merge(regexMatched(negate(regexMatched(streams, \"Noir\"), streams), \"Black & White\"), regexMatched(negate(regexMatched(streams, \"Noir\"), streams), \"Monochrome\"), regexMatched(negate(regexMatched(streams, \"Noir\"), streams), \"Noir Color\"), regexMatched(negate(regexMatched(streams, \"Noir\"), streams), \"Shush Cut\"), regexMatched(negate(regexMatched(streams, \"Noir\"), streams), \"Color\"), regexMatched(negate(regexMatched(streams, \"Noir\"), streams), \"Grayscale\"), regexMatched(negate(regexMatched(streams, \"Noir\"), streams), \"Darkness & Light\")) : []",
     "score": -999999,
     "enabled": true
   },
@@ -890,18 +855,18 @@
     "enabled": true
   },
   {
-    "expression": "/*#Radarr*/ /*HONE Bluray*/ queryType=='movie' ? quality(resolution(regexMatched(regexMatched(negate(regexMatched(streams, \"HONE\"), streams), \"x265\"), \"HONE\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
-    "score": 960000,
+    "expression": "/*#Radarr*/ /*HONE Bluray*/ queryType=='movie' ? quality(resolution(regexMatched(regexMatched(negate(regexMatched(streams, \"HONE\"), streams), \"HONE\"), \"HEVC\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
+    "score": 940000,
     "enabled": true
   },
   {
-    "expression": "/*#Sonarr*/ /*HONE Bluray*/ queryType=='series' ? quality(resolution(regexMatched(regexMatched(negate(regexMatched(streams, \"HONE\"), streams), \"x265\"), \"HONE\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
+    "expression": "/*#Sonarr*/ /*HONE Bluray*/ queryType=='series' ? quality(resolution(regexMatched(regexMatched(negate(regexMatched(streams, \"HONE\"), streams), \"HONE\"), \"HEVC\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
     "score": 940000,
     "enabled": true
   },
   {
     "expression": "/*#Radarr*/ /*HONE WEB*/ queryType=='movie' ? quality(resolution(negate(regexMatched(regexMatched(negate(regexMatched(streams, \"HONE\"), streams), \"HEVC\"), \"Weasley\"), regexMatched(regexMatched(negate(regexMatched(streams, \"HONE\"), streams), \"HEVC\"), \"HONE\")), \"1080p\"), \"WEB-DL\") : []",
-    "score": 940000,
+    "score": 920000,
     "enabled": true
   },
   {
@@ -1040,18 +1005,18 @@
     "enabled": true
   },
   {
-    "expression": "/*#Radarr*/ /*QxR Bluray*/ queryType=='movie' ? quality(resolution(regexMatched(negate(regexMatched(negate(regexMatched(streams, \"QxR\"), streams), \"HONE\"), regexMatched(negate(regexMatched(streams, \"QxR\"), streams), \"x265\")), \"QxR (Radarr)\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
-    "score": 923000,
+    "expression": "/*#Radarr*/ /*QxR Bluray*/ queryType=='movie' ? quality(resolution(regexMatched(regexMatched(negate(regexMatched(streams, \"QxR\", \"HONE\"), streams), \"QxR (Radarr)\"), \"HEVC\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
+    "score": 903000,
     "enabled": true
   },
   {
-    "expression": "/*#Sonarr*/ /*QxR Bluray*/ queryType=='series' ? quality(resolution(regexMatched(negate(regexMatched(negate(regexMatched(streams, \"QxR\"), streams), \"HONE\"), regexMatched(negate(regexMatched(streams, \"QxR\"), streams), \"x265\")), \"QxR (Sonarr)\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
+    "expression": "/*#Sonarr*/ /*QxR Bluray*/ queryType=='series' ? quality(resolution(regexMatched(regexMatched(negate(regexMatched(streams, \"QxR\", \"HONE\"), streams), \"QxR (Sonarr)\"), \"HEVC\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
     "score": 904000,
     "enabled": true
   },
   {
     "expression": "/*#Radarr*/ /*QxR WEB*/ queryType=='movie' ? merge(quality(resolution(regexMatched(negate(regexMatched(negate(regexMatched(streams, \"QxR\"), streams), \"HONE\"), regexMatched(negate(regexMatched(streams, \"QxR\"), streams), \"HEVC\")), \"QxR (Radarr)\"), \"1080p\"), \"WEB-DL\"), quality(resolution(regexMatched(negate(regexMatched(negate(regexMatched(streams, \"QxR\"), streams), \"HONE\"), regexMatched(negate(regexMatched(streams, \"QxR\"), streams), \"HEVC\")), \"QxR (Radarr)\"), \"1080p\"), \"WEBRip\")) : []",
-    "score": 903000,
+    "score": 883000,
     "enabled": true
   },
   {
@@ -1175,18 +1140,18 @@
     "enabled": true
   },
   {
-    "expression": "/*#Radarr*/ /*TAoE Bluray*/ queryType=='movie' ? quality(resolution(regexMatched(regexMatched(negate(regexMatched(streams, \"TAoE\"), streams), \"x265\"), \"TAoE (Radarr)\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
-    "score": 923000,
+    "expression": "/*#Radarr*/ /*TAoE Bluray*/ queryType=='movie' ? quality(resolution(regexMatched(regexMatched(negate(regexMatched(streams, \"TAoE\"), streams), \"TAoE (Radarr)\"), \"HEVC\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
+    "score": 903000,
     "enabled": true
   },
   {
-    "expression": "/*#Sonarr*/ /*TAoE Bluray*/ queryType=='series' ? quality(resolution(regexMatched(regexMatched(negate(regexMatched(streams, \"TAoE\"), streams), \"x265\"), \"TAoE (Sonarr)\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
+    "expression": "/*#Sonarr*/ /*TAoE Bluray*/ queryType=='series' ? quality(resolution(regexMatched(regexMatched(negate(regexMatched(streams, \"TAoE\"), streams), \"TAoE (Sonarr)\"), \"HEVC\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
     "score": 904000,
     "enabled": true
   },
   {
     "expression": "/*#Radarr*/ /*TAoE WEB*/ queryType=='movie' ? merge(quality(resolution(regexMatched(regexMatched(negate(regexMatched(streams, \"TAoE\"), streams), \"HEVC\"), \"TAoE (Radarr)\"), \"1080p\"), \"WEB-DL\"), quality(resolution(regexMatched(regexMatched(negate(regexMatched(streams, \"TAoE\"), streams), \"HEVC\"), \"TAoE (Radarr)\"), \"1080p\"), \"WEBRip\")) : []",
-    "score": 903000,
+    "score": 883000,
     "enabled": true
   },
   {
@@ -1225,12 +1190,12 @@
     "enabled": true
   },
   {
-    "expression": "/*#Radarr*/ /*Vialle Bluray*/ queryType=='movie' ? quality(resolution(regexMatched(regexMatched(negate(regexMatched(streams, \"Vialle\"), streams), \"Vialle\"), \"x265\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
-    "score": 922000,
+    "expression": "/*#Radarr*/ /*Vialle Bluray*/ queryType=='movie' ? quality(resolution(regexMatched(regexMatched(negate(regexMatched(streams, \"Vialle\"), streams), \"Vialle\"), \"HEVC\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
+    "score": 902000,
     "enabled": true
   },
   {
-    "expression": "/*#Sonarr*/ /*Vialle Bluray*/ queryType=='series' ? quality(resolution(regexMatched(regexMatched(negate(regexMatched(streams, \"Vialle\"), streams), \"Vialle\"), \"x265\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
+    "expression": "/*#Sonarr*/ /*Vialle Bluray*/ queryType=='series' ? quality(resolution(regexMatched(regexMatched(negate(regexMatched(streams, \"Vialle\"), streams), \"Vialle\"), \"HEVC\"), \"1080p\"), \"BluRay\", \"BluRay REMUX\") : []",
     "score": 904000,
     "enabled": true
   },
@@ -1260,12 +1225,12 @@
     "enabled": true
   },
   {
-    "expression": "/*#Radarr*/ /*WEB-DL Tier 3*/ queryType=='movie' ? quality(regexMatched(streams, \"ABM\", \"AJP69\", \"BLUTONiUM\", \"BTW\", \"CasStudio\", \"Cinefeel\", \"CRFW\", \"CtrlHD\", \"KHN\", \"KiNGS\", \"LAZY\", \"monkee\", \"MZABI\", \"NOSiViD\", \"NPMS\", \"NTG\", \"QOQ\", \"SA89\", \"SbR\", \"SMURF\", \"TeamSyndicate\", \"TOMMY\", \"TVSmash\", \"WELP\", \"XEBEC\", \"ZoroSenpai\", \"MADSKY\", \"SWEY\", \"CHORTLE\", \"ALLEYESONME\", \"FIEND\"), \"WEB-DL\") : []",
+    "expression": "/*#Radarr*/ /*WEB-DL Tier 3*/ queryType=='movie' ? quality(regexMatched(streams, \"ABM\", \"AJP69\", \"BLUTONiUM\", \"BTW\", \"CasStudio\", \"Cinefeel\", \"CRFW\", \"CtrlHD\", \"KHN\", \"KiNGS\", \"LAZY\", \"monkee\", \"MZABI\", \"NOSiViD\", \"NPMS\", \"NTG\", \"QOQ\", \"SA89\", \"SbR\", \"SMURF\", \"TeamSyndicate\", \"TOMMY\", \"TVSmash\", \"WELP\", \"XEBEC\", \"ZoroSenpai\", \"MADSKY\", \"SWEY\", \"CHORTLE\", \"ALLEYESONME\", \"FIEND\", \"TheDutch\"), \"WEB-DL\") : []",
     "score": 60,
     "enabled": true
   },
   {
-    "expression": "/*#Sonarr*/ /*WEB-DL Tier 3*/ queryType=='series' ? quality(regexMatched(streams, \"ABM\", \"AJP69\", \"BLUTONiUM\", \"BTW\", \"CasStudio\", \"Cinefeel\", \"CRFW\", \"CtrlHD\", \"KHN\", \"KiNGS\", \"LAZY\", \"monkee\", \"MZABI\", \"NOSiViD\", \"NPMS\", \"NTG\", \"QOQ\", \"SA89\", \"SbR\", \"SMURF\", \"TeamSyndicate\", \"TOMMY\", \"TVSmash\", \"WELP\", \"XEBEC\", \"ZoroSenpai\", \"MADSKY\", \"SWEY\", \"CHORTLE\", \"ALLEYESONME\", \"FIEND\"), \"WEB-DL\") : []",
+    "expression": "/*#Sonarr*/ /*WEB-DL Tier 3*/ queryType=='series' ? quality(regexMatched(streams, \"ABM\", \"AJP69\", \"BLUTONiUM\", \"BTW\", \"CasStudio\", \"Cinefeel\", \"CRFW\", \"CtrlHD\", \"KHN\", \"KiNGS\", \"LAZY\", \"monkee\", \"MZABI\", \"NOSiViD\", \"NPMS\", \"NTG\", \"QOQ\", \"SA89\", \"SbR\", \"SMURF\", \"TeamSyndicate\", \"TOMMY\", \"TVSmash\", \"WELP\", \"XEBEC\", \"ZoroSenpai\", \"MADSKY\", \"SWEY\", \"CHORTLE\", \"ALLEYESONME\", \"FIEND\", \"TheDutch\"), \"WEB-DL\") : []",
     "score": 60,
     "enabled": true
   },
@@ -1291,7 +1256,7 @@
   },
   {
     "expression": "/*#Radarr*/ /*Weasley WEB*/ queryType=='movie' ? merge(quality(resolution(regexMatched(streams, \"Weasley\"), \"1080p\"), \"WEB-DL\"), quality(resolution(regexMatched(streams, \"Weasley\"), \"1080p\"), \"WEBRip\")) : []",
-    "score": 903000,
+    "score": 883000,
     "enabled": true
   },
   {

@@ -5,11 +5,6 @@
     "score": 0
   },
   {
-    "name": "147",
-    "pattern": "/(?<=^|[\\s.-])147\\b/i",
-    "score": 0
-  },
-  {
     "name": "3D",
     "pattern": "/(?<=\\b[12]\\d{3}\\b).*\\b((Blu[-]?ray|BD)?3D|((H(alf)?|F(ull)?).?)?(O(ver)?.?U(nder)?|S(ide)?[\\W_]?B(y)?.?S(ide)?))\\b/i",
     "score": 0
@@ -55,11 +50,6 @@
     "score": 0
   },
   {
-    "name": "AMOR",
-    "pattern": "/(?<=^|[\\s.-])AMOR\\b/i",
-    "score": 0
-  },
-  {
     "name": "AOC",
     "pattern": "/(?<=^|[\\s.-])AOC\\b/i",
     "score": 0
@@ -85,11 +75,6 @@
     "score": 0
   },
   {
-    "name": "ASD87",
-    "pattern": "/(?<=^|[\\s.-])ASD87\\b/i",
-    "score": 0
-  },
-  {
     "name": "ATELiER",
     "pattern": "/(?<=^|[\\s.-])ATELiER\\b/i",
     "score": 0
@@ -112,11 +97,6 @@
   {
     "name": "AZVD",
     "pattern": "/(?<=^|[\\s.-])AZVD\\b/i",
-    "score": 0
-  },
-  {
-    "name": "Aio",
-    "pattern": "/(?<=^|[\\s.-])Aio\\b/i",
     "score": 0
   },
   {
@@ -195,23 +175,8 @@
     "score": 0
   },
   {
-    "name": "BNL",
-    "pattern": "/(?<=^|[\\s.-])BNL\\b/i",
-    "score": 0
-  },
-  {
     "name": "BOLS",
     "pattern": "/(?<=^|[\\s.-])BOLS\\b/i",
-    "score": 0
-  },
-  {
-    "name": "BRUTE",
-    "pattern": "/(?<=^|[\\s.-])BRUTE\\b/i",
-    "score": 0
-  },
-  {
-    "name": "BSTD",
-    "pattern": "/(?<=^|[\\s.-])BSTD\\b/i",
     "score": 0
   },
   {
@@ -237,16 +202,6 @@
   {
     "name": "BYNDR",
     "pattern": "/(?<=^|[\\s.-])BYNDR\\b/i",
-    "score": 0
-  },
-  {
-    "name": "Baer",
-    "pattern": "/(?<=^|[\\s.-])Baer\\b/i",
-    "score": 0
-  },
-  {
-    "name": "BakedFEL",
-    "pattern": "/(?<=^|[\\s.-])BakedFEL\\b/i",
     "score": 0
   },
   {
@@ -305,28 +260,13 @@
     "score": 0
   },
   {
-    "name": "CART",
-    "pattern": "/(?<=^|[\\s.-])CART\\b/i",
-    "score": 0
-  },
-  {
     "name": "CBFM",
     "pattern": "/(?<=^|[\\s.-])CBFM\\b/i",
     "score": 0
   },
   {
-    "name": "CHD",
-    "pattern": "/(?<=^|[\\s.-])CHD\\b/i",
-    "score": 0
-  },
-  {
     "name": "CHORTLE",
     "pattern": "/(?<=^|[\\s.-])CHORTLE\\b/i",
-    "score": 0
-  },
-  {
-    "name": "CJ",
-    "pattern": "/(?<=^|[\\s.-])CJ\\b/i",
     "score": 0
   },
   {
@@ -367,11 +307,6 @@
   {
     "name": "CRUD",
     "pattern": "/(?<=^|[\\s.-])CRUD\\b/i",
-    "score": 0
-  },
-  {
-    "name": "CRX",
-    "pattern": "/(?<=^|[\\s.-])CRX\\b/i",
     "score": 0
   },
   {
@@ -580,11 +515,6 @@
     "score": 0
   },
   {
-    "name": "E1",
-    "pattern": "/(?<=^|[\\s.-])E1\\b/i",
-    "score": 0
-  },
-  {
     "name": "E76",
     "pattern": "/(?<=^|[\\s.-])E76\\b/i",
     "score": 0
@@ -592,11 +522,6 @@
   {
     "name": "EA",
     "pattern": "/(?<=^|[\\s.-])EA\\b/i",
-    "score": 0
-  },
-  {
-    "name": "EBCP",
-    "pattern": "/(?<=^|[\\s.-])EBCP\\b/i",
     "score": 0
   },
   {
@@ -617,11 +542,6 @@
   {
     "name": "ESiR",
     "pattern": "/(?<=^|[\\s.-])ESiR\\b/i",
-    "score": 0
-  },
-  {
-    "name": "EXCiSION",
-    "pattern": "/(?<=^|[\\s.-])EXCiSION\\b/i",
     "score": 0
   },
   {
@@ -735,38 +655,8 @@
     "score": 0
   },
   {
-    "name": "G4MBiT",
-    "pattern": "/(?<=^|[\\s.-])G4MBiT\\b/i",
-    "score": 0
-  },
-  {
-    "name": "GALAXY",
-    "pattern": "/(?<=^|[\\s.-])GALAXY\\b/i",
-    "score": 0
-  },
-  {
-    "name": "GALVANiZE",
-    "pattern": "/(?<=^|[\\s.-])GALVANiZE\\b/i",
-    "score": 0
-  },
-  {
-    "name": "GL",
-    "pattern": "/(?<=^|[\\s.-])GL\\b/i",
-    "score": 0
-  },
-  {
     "name": "GNOME",
     "pattern": "/(?<=^|[\\s.-])GNOME\\b/i",
-    "score": 0
-  },
-  {
-    "name": "GOLIATN",
-    "pattern": "/(?<=^|[\\s.-])GOLIATN\\b/i",
-    "score": 0
-  },
-  {
-    "name": "GR",
-    "pattern": "/(?<=^|[\\s.-])GR\\b/i",
     "score": 0
   },
   {
@@ -777,11 +667,6 @@
   {
     "name": "GS88",
     "pattern": "/(?<=^|[\\s.-])GS88\\b/i",
-    "score": 0
-  },
-  {
-    "name": "GZ",
-    "pattern": "/(?<=^|[\\s.-])GZ\\b/i",
     "score": 0
   },
   {
@@ -820,11 +705,6 @@
     "score": 0
   },
   {
-    "name": "H@M",
-    "pattern": "/(?<=^|[\\s.-])H@M\\b/i",
-    "score": 0
-  },
-  {
     "name": "HANDJOB",
     "pattern": "/(?<=^|[\\s.-])HANDJOB\\b/i",
     "score": 0
@@ -837,11 +717,6 @@
   {
     "name": "HBO Max",
     "pattern": "/\\b(HMAX|HBOM)\\b|\\bHBO[ ._-]?MAX[ ._-]WEB[ ._-]?(DL|RIP)\\b/i",
-    "score": 0
-  },
-  {
-    "name": "HDC",
-    "pattern": "/(?<=^|[\\s.-])HDC\\b/i",
     "score": 0
   },
   {
@@ -880,11 +755,6 @@
     "score": 0
   },
   {
-    "name": "HDmonSK",
-    "pattern": "/(?<=^|[\\s.-])HDmonSK\\b/i",
-    "score": 0
-  },
-  {
     "name": "HDv0T",
     "pattern": "/(?<=^|[\\s.-])HDv0T\\b/i",
     "score": 0
@@ -917,16 +787,6 @@
   {
     "name": "HONE",
     "pattern": "/(?<=^|[\\s.-])HONE\\b/i",
-    "score": 0
-  },
-  {
-    "name": "HQMUX",
-    "pattern": "/(?<=^|[\\s.-])HQMUX\\b/i",
-    "score": 0
-  },
-  {
-    "name": "HR",
-    "pattern": "/(?<=^|[\\s.-])HR\\b/i",
     "score": 0
   },
   {
@@ -995,11 +855,6 @@
     "score": 0
   },
   {
-    "name": "J2G",
-    "pattern": "/(?<=^|[\\s.-])J2G\\b/i",
-    "score": 0
-  },
-  {
     "name": "JFF",
     "pattern": "/(?<=^|[\\s.-])JFF\\b/i",
     "score": 0
@@ -1007,11 +862,6 @@
   {
     "name": "JKP",
     "pattern": "/(?<=^|[\\s.-])JKP\\b/i",
-    "score": 0
-  },
-  {
-    "name": "JM",
-    "pattern": "/(?<=^|[\\s.-])JM\\b/i",
     "score": 0
   },
   {
@@ -1120,11 +970,6 @@
     "score": 0
   },
   {
-    "name": "M13",
-    "pattern": "/(?<=^|[\\s.-])M13\\b/i",
-    "score": 0
-  },
-  {
     "name": "MADSKY",
     "pattern": "/(?<=^|[\\s.-])MADSKY\\b/i",
     "score": 0
@@ -1142,16 +987,6 @@
   {
     "name": "MDR",
     "pattern": "/(?<=^|[\\s.-])MDR\\b/i",
-    "score": 0
-  },
-  {
-    "name": "MGs",
-    "pattern": "/(?<=^|[\\s.-])MGs\\b/i",
-    "score": 0
-  },
-  {
-    "name": "MHYSA",
-    "pattern": "/(?<=^|[\\s.-])MHYSA\\b/i",
     "score": 0
   },
   {
@@ -1280,11 +1115,6 @@
     "score": 0
   },
   {
-    "name": "Natuyuki",
-    "pattern": "/(?<=^|[\\s.-])Natuyuki\\b/i",
-    "score": 0
-  },
-  {
     "name": "Netflix",
     "pattern": "/\\b(NF|Netflix)\\b/i",
     "score": 0
@@ -1292,11 +1122,6 @@
   {
     "name": "NhaNc3",
     "pattern": "/(?<=^|[\\s.-])NhaNc3\\b/i",
-    "score": 0
-  },
-  {
-    "name": "NiBuRu",
-    "pattern": "/(?<=^|[\\s.-])NiBuRu\\b/i",
     "score": 0
   },
   {
@@ -1370,11 +1195,6 @@
     "score": 0
   },
   {
-    "name": "ORBiT",
-    "pattern": "/(?<=^|[\\s.-])ORBiT\\b/i",
-    "score": 0
-  },
-  {
     "name": "ORiGEN",
     "pattern": "/(?<=^|[\\s.-])ORiGEN\\b/i",
     "score": 0
@@ -1410,16 +1230,6 @@
     "score": 0
   },
   {
-    "name": "Otaibi",
-    "pattern": "/(?<=^|[\\s.-])Otaibi\\b/i",
-    "score": 0
-  },
-  {
-    "name": "P0W4HD",
-    "pattern": "/(?<=^|[\\s.-])P0W4HD\\b/i",
-    "score": 0
-  },
-  {
     "name": "PCM",
     "pattern": "/\\b(l?)PCM(\\b|\\d)/i",
     "score": 0
@@ -1435,11 +1245,6 @@
     "score": 0
   },
   {
-    "name": "PLAN9",
-    "pattern": "/(?<=^|[\\s.-])PLAN9\\b/i",
-    "score": 0
-  },
-  {
     "name": "PLUTONiUM",
     "pattern": "/(?<=^|[\\s.-])PLUTONiUM\\b/i",
     "score": 0
@@ -1447,11 +1252,6 @@
   {
     "name": "PMI",
     "pattern": "/(?<=^|[\\s.-])PMI\\b/i",
-    "score": 0
-  },
-  {
-    "name": "POH",
-    "pattern": "/(?<=^|[\\s.-])POH\\b/i",
     "score": 0
   },
   {
@@ -1465,11 +1265,6 @@
     "score": 0
   },
   {
-    "name": "Palm",
-    "pattern": "/(?<=^|[\\s.-])Palm\\b/i",
-    "score": 0
-  },
-  {
     "name": "Paramount+",
     "pattern": "/\\b(PMTP|Paramount Plus)\\b/i",
     "score": 0
@@ -1480,11 +1275,6 @@
     "score": 0
   },
   {
-    "name": "Penumbra",
-    "pattern": "/(?<=^|[\\s.-])Penumbra\\b/i",
-    "score": 0
-  },
-  {
     "name": "PerfectionHD",
     "pattern": "/(?<=^|[\\s.-])PerfectionHD\\b/i",
     "score": 0
@@ -1492,11 +1282,6 @@
   {
     "name": "PiG30N",
     "pattern": "/(?<=^|[\\s.-])PiG30N\\b/i",
-    "score": 0
-  },
-  {
-    "name": "PiMP",
-    "pattern": "/(?<=^|[\\s.-])PiMP\\b/i",
     "score": 0
   },
   {
@@ -1542,16 +1327,6 @@
   {
     "name": "Precompiled-f4725b00",
     "pattern": "/(?:(?<=^|[\\s.-])(?:DON|REBORN|SoLaR|TeamSyndicate|ZoroSenpai)\\b)/i",
-    "score": 0
-  },
-  {
-    "name": "Prestige",
-    "pattern": "/(?<=^|[\\s.-])Prestige\\b/i",
-    "score": 0
-  },
-  {
-    "name": "PriMeHD",
-    "pattern": "/(?<=^|[\\s.-])PriMeHD\\b/i",
     "score": 0
   },
   {
@@ -1635,11 +1410,6 @@
     "score": 0
   },
   {
-    "name": "ROCiNANTE",
-    "pattern": "/(?<=^|[\\s.-])ROCiNANTE\\b/i",
-    "score": 0
-  },
-  {
     "name": "RTN",
     "pattern": "/(?<=^|[\\s.-])RTN\\b/i",
     "score": 0
@@ -1690,11 +1460,6 @@
     "score": 0
   },
   {
-    "name": "Rose3Thorn",
-    "pattern": "/(?<=^|[\\s.-])Rose3Thorn\\b/i",
-    "score": 0
-  },
-  {
     "name": "SA89",
     "pattern": "/(?<=^|[\\s.-])SA89\\b/i",
     "score": 0
@@ -1717,11 +1482,6 @@
   {
     "name": "SMURF",
     "pattern": "/(?<=^|[\\s.-])SMURF\\b/i",
-    "score": 0
-  },
-  {
-    "name": "SOP",
-    "pattern": "/(?<=^|[\\s.-])SOP\\b/i",
     "score": 0
   },
   {
@@ -1755,11 +1515,6 @@
     "score": 0
   },
   {
-    "name": "SUPER",
-    "pattern": "/(?<=^|[\\s.-])SUPER\\b/i",
-    "score": 0
-  },
-  {
     "name": "SWEY",
     "pattern": "/(?<=^|[\\s.-])SWEY\\b/i",
     "score": 0
@@ -1782,11 +1537,6 @@
   {
     "name": "SbR",
     "pattern": "/(?<=^|[\\s.-])SbR\\b/i",
-    "score": 0
-  },
-  {
-    "name": "Seal",
-    "pattern": "/(?<=^|[\\s.-])Seal\\b/i",
     "score": 0
   },
   {
@@ -1830,11 +1580,6 @@
     "score": 0
   },
   {
-    "name": "SiMPLE",
-    "pattern": "/(?<=^|[\\s.-])SiMPLE\\b/i",
-    "score": 0
-  },
-  {
     "name": "SillyBird",
     "pattern": "/(?<=^|[\\s.-])SillyBird\\b/i",
     "score": 0
@@ -1862,11 +1607,6 @@
   {
     "name": "SoLaR",
     "pattern": "/(?<=^|[\\s.-])SoLaR\\b/i",
-    "score": 0
-  },
-  {
-    "name": "Softboat",
-    "pattern": "/(?<=^|[\\s.-])Softboat\\b/i",
     "score": 0
   },
   {
@@ -2000,6 +1740,11 @@
     "score": 0
   },
   {
+    "name": "TheDutch",
+    "pattern": "/(?<=^|[\\s.-])TheDutch\\b/i",
+    "score": 0
+  },
+  {
     "name": "TheFarm",
     "pattern": "/(?<=^|[\\s.-])TheFarm\\b/i",
     "score": 0
@@ -2041,7 +1786,7 @@
   },
   {
     "name": "UHD WEBRip Release Groups",
-    "pattern": "/(?<=^|[\\s.-])(0BSiDiAN|147|Aio|AJP69|AMOR|aNDy|ARiN|ASD87|ATELiER|AZVD|BakedFEL|BAT1|BBW|BMF|BNL|BRUTE|BSTD|BV|Cache|CALiGARi|CART|c0kE|Chotab|CJ|coffee|CONSORTiUM|CRiME|CRiSC|CRX|D-Z0N3|Dariush|de[42]|decibeL|DiRTY|DON|E.N.D|E1|E76|EA|EBCP|EbP|Eby|EDPH|ENDSkY|ESiR|EXCiSION|eXterminator|faBR|FANDANGO|FoRM|FraMeSToR|FTO|GALAXY|Geek|GL|GR|GrapeHD|GS88|GutS|Gyroscope|GZ|H@M|hdalx|HDL|HDMaNiAcS|HDmonSK|HDV|HDv0T|HDxT|HiDt|HiFi|HiP|HQMUX|HR|IDE|iFT|iLL|iLoveHD|IMNEWHERE|Ivandro|J2G|JewelBox|JKP|JM|KamiKaze|KASHMiR|Krispy|Kururun|LiNG|LolHD|LoRD|luvBB|M13|MCR|MGs|MHYSA|Narkyy|Natuyuki|NCmt|NiBuRu|NiP|nmd|NorTV|NoVA|NyHD|O2STK|OB1|OmertaHD|ORBiT|ORiGEN|Otaibi|Palm|pcroland|Penumbra|PerfectionHD|PiG30N|PiMP|PiPicK|playHD|POH|Positive|Prestige|PTer|PuTao|RDK123|REBORN|REPTiLE|RiCO|RightSIZE|RO|Rose3Thorn|rttr|SA89|SaL|SaNcTi|ShAnKs|SiMPLE|Skazhutin|Softboat|SoLaR|SOP|SPHD|SPEED|SuBHD|TayTO|TBB|TDD|TeamSyndicate|ThD|TnP|ToK|UxO|VD|VietHD|VLAD|VorteX|W4NK3R|WESTSiDE|WiHD|WiLF|WMING|xander|XFR|ZIMBO|ZiNC|ZoroSenpai|ZQ)\\b/i",
+    "pattern": "/(?<=^|[\\s.-])(0BSiDiAN|147|AFKI|Aio|AMOR|aNDy|ARiN|ASD87|ATELiER|AZVD|BakedFEL|BAT1|BBW|BMF|BNL|BRUTE|BSTD|BV|Cache|CALiGARi|CART|c0kE|Chotab|CJ|coffee|CONSORTiUM|CRiME|CRiSC|CRX|D-Z0N3|Dariush|de[42]|decibeL|DiRTY|DON|E.N.D|E1|E76|EA|EBCP|EbP|Eby|EDPH|ENDSkY|ESiR|EXCiSION|eXterminator|faBR|FANDANGO|Floppy|FoRM|FraMeSToR|Friday|FTO|GALAXY|Geek|GL|GR|GrapeHD|GS88|GutS|Gyroscope|GZ|H@M|hdalx|HDL|HDMaNiAcS|HDmonSK|HDV|HDv0T|HDxT|HiDt|HiFi|HiP|HQMUX|HR|IDE|iFT|iLL|iLoveHD|IMNEWHERE|Ivandro|J2G|JewelBox|JKP|JM|KamiKaze|KASHMiR|Krispy|Kururun|LiNG|LolHD|LoRD|luvBB|M13|MCR|MGs|MHYSA|Narkyy|Natuyuki|NCmt|NiBuRu|NiP|nmd|Noir|NorTV|NoVA|NyHD|O2STK|OB1|OmertaHD|ORBiT|ORiGEN|Otaibi|Palm|pcroland|Penumbra|PerfectionHD|PiG30N|PiMP|PiPicK|playHD|POH|Positive|Prestige|PTer|PuTao|RDK123|REBORN|REPTiLE|RiCO|RightSIZE|RO|RoJYA|Rose3Thorn|rttr|SA89|SaL|SaNcTi|ShAnKs|SiMPLE|Skazhutin|Softboat|SoLaR|SOP|SPHD|SPEED|SuBHD|SUPER|TAiCHi|TayTO|TBB|TDD|TeamSyndicate|ThD|TnP|ToK|UxO|VD|VietHD|VLAD|VorteX|W4NK3R|WESTSiDE|WiHD|WiLF|WMING|xander|XFR|ZIMBO|ZiNC|ZoroSenpai|ZQ)\\b/i",
     "score": 0
   },
   {
@@ -2055,16 +1800,6 @@
     "score": 0
   },
   {
-    "name": "UxO",
-    "pattern": "/(?<=^|[\\s.-])UxO\\b/i",
-    "score": 0
-  },
-  {
-    "name": "VD",
-    "pattern": "/(?<=^|[\\s.-])VD\\b/i",
-    "score": 0
-  },
-  {
     "name": "VD0N",
     "pattern": "/(?<=^|[\\s.-])VD0N\\b/i",
     "score": 0
@@ -2072,11 +1807,6 @@
   {
     "name": "VECTOR",
     "pattern": "/(?<=^|[\\s.-])VECTOR\\b/i",
-    "score": 0
-  },
-  {
-    "name": "VLAD",
-    "pattern": "/(?<=^|[\\s.-])VLAD\\b/i",
     "score": 0
   },
   {
@@ -2117,11 +1847,6 @@
   {
     "name": "VisionXpert",
     "pattern": "/(?<=^|[\\s.-])VisionXpert\\b/i",
-    "score": 0
-  },
-  {
-    "name": "VorteX",
-    "pattern": "/(?<=^|[\\s.-])VorteX\\b/i",
     "score": 0
   },
   {
@@ -2180,11 +1905,6 @@
     "score": 0
   },
   {
-    "name": "WiLDCAT",
-    "pattern": "/(?<=^|[\\s.-])WiLDCAT\\b/i",
-    "score": 0
-  },
-  {
     "name": "WiLF",
     "pattern": "/(?<=^|[\\s.-])WiLF\\b/i",
     "score": 0
@@ -2192,11 +1912,6 @@
   {
     "name": "XEBEC",
     "pattern": "/(?<=^|[\\s.-])XEBEC\\b/i",
-    "score": 0
-  },
-  {
-    "name": "XFR",
-    "pattern": "/(?<=^|[\\s.-])XFR\\b/i",
     "score": 0
   },
   {
@@ -2260,16 +1975,6 @@
     "score": 0
   },
   {
-    "name": "aBa",
-    "pattern": "/(?<=^|[\\s.-])aBa\\b/i",
-    "score": 0
-  },
-  {
-    "name": "aNDy",
-    "pattern": "/(?<=^|[\\s.-])aNDy\\b/i",
-    "score": 0
-  },
-  {
     "name": "alfaHD",
     "pattern": "/(?<=^|[\\s.-])alfaHD\\b/i",
     "score": 0
@@ -2285,18 +1990,8 @@
     "score": 0
   },
   {
-    "name": "cFc",
-    "pattern": "/(?<=^|[\\s.-])cFc\\b/i",
-    "score": 0
-  },
-  {
     "name": "cXcY",
     "pattern": "/(?<=^|[\\s.-])cXcY\\b/i",
-    "score": 0
-  },
-  {
-    "name": "coffee",
-    "pattern": "/(?<=^|[\\s.-])coffee\\b/i",
     "score": 0
   },
   {
@@ -2325,11 +2020,6 @@
     "score": 0
   },
   {
-    "name": "eXterminator",
-    "pattern": "/(?<=^|[\\s.-])eXterminator\\b/i",
-    "score": 0
-  },
-  {
     "name": "eckomega",
     "pattern": "/(?<=^|[\\s.-])eckomega\\b/i",
     "score": 0
@@ -2337,11 +2027,6 @@
   {
     "name": "edge2020",
     "pattern": "/(?<=^|[\\s.-])edge2020\\b/i",
-    "score": 0
-  },
-  {
-    "name": "faBR",
-    "pattern": "/(?<=^|[\\s.-])faBR\\b/i",
     "score": 0
   },
   {
@@ -2355,11 +2040,6 @@
     "score": 0
   },
   {
-    "name": "hdalx",
-    "pattern": "/(?<=^|[\\s.-])hdalx\\b/i",
-    "score": 0
-  },
-  {
     "name": "iFT",
     "pattern": "/(?<=^|[\\s.-])iFT\\b/i",
     "score": 0
@@ -2370,18 +2050,8 @@
     "score": 0
   },
   {
-    "name": "iLoveHD",
-    "pattern": "/(?<=^|[\\s.-])iLoveHD\\b/i",
-    "score": 0
-  },
-  {
     "name": "iNFLiKTED",
     "pattern": "/(?<=^|[\\s.-])iNFLiKTED\\b/i",
-    "score": 0
-  },
-  {
-    "name": "iON",
-    "pattern": "/(?<=^|[\\s.-])iON\\b/i",
     "score": 0
   },
   {
@@ -2395,18 +2065,8 @@
     "score": 0
   },
   {
-    "name": "j3rico",
-    "pattern": "/(?<=^|[\\s.-])j3rico\\b/i",
-    "score": 0
-  },
-  {
     "name": "jennaortegaUHD",
     "pattern": "/(?<=^|[\\s.-])jennaortega(UHD)?\\b/i",
-    "score": 0
-  },
-  {
-    "name": "luvBB",
-    "pattern": "/(?<=^|[\\s.-])luvBB\\b/i",
     "score": 0
   },
   {
@@ -2427,11 +2087,6 @@
   {
     "name": "noxxus",
     "pattern": "/(?<=^|[\\s.-])noxxus\\b/i",
-    "score": 0
-  },
-  {
-    "name": "pcroland",
-    "pattern": "/(?<=^|[\\s.-])pcroland\\b/i",
     "score": 0
   },
   {
@@ -2487,16 +2142,6 @@
   {
     "name": "x0r",
     "pattern": "/(?<=^|[\\s.-])x0r\\b/i",
-    "score": 0
-  },
-  {
-    "name": "x265",
-    "pattern": "/[x][ ._-]?265|\\bHEVC(\\b|\\d)/i",
-    "score": 0
-  },
-  {
-    "name": "xander",
-    "pattern": "/(?<=^|[\\s.-])xander\\b/i",
     "score": 0
   }
 ]
