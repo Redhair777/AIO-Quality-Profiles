@@ -1310,11 +1310,6 @@
     "enabled": true
   },
   {
-    "expression": "/*#Sonarr*/ /*UHD WEBRip*/ queryType=='series' ? quality(resolution(regexMatched(regexMatched(regexMatched(streams, \"UHD WEBRip Release Groups\"), \"Basic HDR Formats\"), \"HEVC\"), \"1080p\"), \"WEBRip\") : []",
-    "score": 720000,
-    "enabled": true
-  },
-  {
     "expression": "/*#Radarr*/ /*Upscale*/ queryType=='movie' ? regexMatched(streams, \"Movie Upscale\") : []",
     "score": -999999,
     "enabled": true
