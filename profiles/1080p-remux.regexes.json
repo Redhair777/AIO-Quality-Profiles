@@ -220,6 +220,11 @@
     "score": 0
   },
   {
+    "name": "BTBN",
+    "pattern": "/(?<=^|[\\s.-])BTBN\\b/i",
+    "score": 0
+  },
+  {
     "name": "BTM",
     "pattern": "/(?<=^|[\\s.-])(BEN[ ._-]THE[ ._-]MEN|BEN|BTM)\\b/i",
     "score": 0
@@ -377,11 +382,6 @@
   {
     "name": "CRFW",
     "pattern": "/(?<=^|[\\s.-])CRFW\\b/i",
-    "score": 0
-  },
-  {
-    "name": "CRUD",
-    "pattern": "/(?<=^|[\\s.-])CRUD\\b/i",
     "score": 0
   },
   {
@@ -757,11 +757,6 @@
   {
     "name": "GL",
     "pattern": "/(?<=^|[\\s.-])GL\\b/i",
-    "score": 0
-  },
-  {
-    "name": "GNOME",
-    "pattern": "/(?<=^|[\\s.-])GNOME\\b/i",
     "score": 0
   },
   {
@@ -1240,11 +1235,6 @@
     "score": 0
   },
   {
-    "name": "NINJACENTRAL",
-    "pattern": "/(?<=^|[\\s.-])NINJACENTRAL\\b/i",
-    "score": 0
-  },
-  {
     "name": "NOSiViD",
     "pattern": "/(?<=^|[\\s.-])NOSiViD\\b/i",
     "score": 0
@@ -1417,11 +1407,6 @@
   {
     "name": "PCM",
     "pattern": "/\\b(l?)PCM(\\b|\\d)/i",
-    "score": 0
-  },
-  {
-    "name": "PHOENiX",
-    "pattern": "/(?<=^|[\\s.-])PHOENiX\\b/i",
     "score": 0
   },
   {
@@ -1640,11 +1625,6 @@
     "score": 0
   },
   {
-    "name": "ROCCaT",
-    "pattern": "/(?<=^|[\\s.-])ROCCaT\\b/i",
-    "score": 0
-  },
-  {
     "name": "ROCiNANTE",
     "pattern": "/(?<=^|[\\s.-])ROCiNANTE\\b/i",
     "score": 0
@@ -1840,11 +1820,6 @@
     "score": 0
   },
   {
-    "name": "SiGMA",
-    "pattern": "/(?<=^|[\\s.-])SiGMA\\b/i",
-    "score": 0
-  },
-  {
     "name": "SiMPLE",
     "pattern": "/(?<=^|[\\s.-])SiMPLE\\b/i",
     "score": 0
@@ -1912,11 +1887,6 @@
   {
     "name": "SumVision",
     "pattern": "/(?<=^|[\\s.-])SumVision\\b/i",
-    "score": 0
-  },
-  {
-    "name": "SwAgLaNdEr",
-    "pattern": "/(?<=^|[\\s.-])SwAgLaNdEr\\b/i",
     "score": 0
   },
   {
