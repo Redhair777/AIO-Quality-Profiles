@@ -700,6 +700,11 @@
     "score": 0
   },
   {
+    "name": "FANBOY",
+    "pattern": "/(?<=^|[\\s.-])FANBOY\\b/i",
+    "score": 0
+  },
+  {
     "name": "FANDANGO",
     "pattern": "/(?<=^|[\\s.-])FANDANGO\\b/i",
     "score": 0

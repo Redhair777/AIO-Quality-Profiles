@@ -1345,22 +1345,22 @@
     "enabled": true
   },
   {
-    "expression": "/*#Radarr*/ /*WEB-DL MoVie Tier 2*/ queryType=='movie' ? quality(regexMatched(streams, \"SWEY\", \"CHORTLE\", \"TheDutch\", \"ALLEYESONME\"), \"WEB-DL\") : []",
+    "expression": "/*#Radarr*/ /*WEB-DL MoVie Tier 2*/ queryType=='movie' ? quality(regexMatched(streams, \"SWEY\", \"CHORTLE\", \"TheDutch\"), \"WEB-DL\") : []",
     "score": 80,
     "enabled": true
   },
   {
-    "expression": "/*#Radarr*/ /*WEB-DL MoVie Tier 3*/ queryType=='movie' ? quality(regexMatched(streams, \"CMRG\", \"HONE\", \"Kitsune\", \"playWEB\", \"TEPES\", \"XEBEC\", \"NTb\", \"BYNDR\"), \"WEB-DL\") : []",
+    "expression": "/*#Radarr*/ /*WEB-DL MoVie Tier 3*/ queryType=='movie' ? quality(regexMatched(streams, \"CMRG\", \"HONE\", \"Kitsune\", \"playWEB\", \"TEPES\", \"XEBEC\", \"NTb\", \"BYNDR\", \"ALLEYESONME\"), \"WEB-DL\") : []",
     "score": 60,
     "enabled": true
   },
   {
-    "expression": "/*#Radarr*/ /*WEB-DL MoVie Tier 4*/ queryType=='movie' ? quality(regexMatched(streams, \"AJP69\", \"BLUTONiUM\", \"CRFW\", \"Cinefeel\", \"CtrlHD\", \"FIEND\", \"KHN\", \"KiNGS\", \"LAZY\", \"MADSKY\", \"MZABI\", \"NOSiViD\", \"NPMS\", \"NTG\", \"QOQ\", \"SA89\", \"SMURF\", \"SbR\", \"TOMMY\", \"TVSmash\", \"TeamSyndicate\", \"WELP\", \"ZoroSenpai\", \"monkee\", \"RAWR\", \"ABM\", \"BTBN\"), \"WEB-DL\") : []",
+    "expression": "/*#Radarr*/ /*WEB-DL MoVie Tier 4*/ queryType=='movie' ? quality(regexMatched(streams, \"AJP69\", \"BLUTONiUM\", \"CRFW\", \"Cinefeel\", \"CtrlHD\", \"FIEND\", \"KHN\", \"KiNGS\", \"LAZY\", \"MADSKY\", \"MZABI\", \"NOSiViD\", \"NPMS\", \"NTG\", \"QOQ\", \"SA89\", \"SMURF\", \"SbR\", \"TOMMY\", \"TVSmash\", \"TeamSyndicate\", \"WELP\", \"ZoroSenpai\", \"monkee\", \"RAWR\", \"ABM\", \"BTBN\", \"SiC\", \"FANBOY\"), \"WEB-DL\") : []",
     "score": 40,
     "enabled": true
   },
   {
-    "expression": "/*#Radarr*/ /*WEB-DL MoVie Tier 5*/ queryType=='movie' ? quality(regexMatched(streams, \"APEX\", \"BLOOM\", \"HHWEB\", \"PTP\", \"RTN\", \"SiC\", \"ViSUM\", \"dB\"), \"WEB-DL\") : []",
+    "expression": "/*#Radarr*/ /*WEB-DL MoVie Tier 5*/ queryType=='movie' ? quality(regexMatched(streams, \"APEX\", \"BLOOM\", \"HHWEB\", \"PTP\", \"RTN\", \"ViSUM\", \"dB\"), \"WEB-DL\") : []",
     "score": 20,
     "enabled": true
   },
