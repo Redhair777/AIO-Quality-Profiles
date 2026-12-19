@@ -425,6 +425,11 @@
     "score": 0
   },
   {
+    "name": "DUDU",
+    "pattern": "/(?<=^|[\\s.-])DUDU\\b/i",
+    "score": 0
+  },
+  {
     "name": "DUSKLiGHT",
     "pattern": "/(?<=^|[\\s.-])DUSKLiGHT\\b/i",
     "score": 0
@@ -1392,6 +1397,11 @@
   {
     "name": "RTN",
     "pattern": "/(?<=^|[\\s.-])RTN\\b/i",
+    "score": 0
+  },
+  {
+    "name": "RUDR",
+    "pattern": "/(?<=^|[\\s.-])RUDR\\b/i",
     "score": 0
   },
   {

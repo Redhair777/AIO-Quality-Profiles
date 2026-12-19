@@ -1305,12 +1305,12 @@
     "enabled": true
   },
   {
-    "expression": "/*#Radarr*/ /*WEB-DL MoVie Tier 3*/ queryType=='movie' ? quality(regexMatched(streams, \"CMRG\", \"HONE\", \"Kitsune\", \"playWEB\", \"TEPES\", \"XEBEC\", \"NTb\", \"BYNDR\", \"ALLEYESONME\"), \"WEB-DL\") : []",
+    "expression": "/*#Radarr*/ /*WEB-DL MoVie Tier 3*/ queryType=='movie' ? quality(regexMatched(streams, \"CMRG\", \"HONE\", \"Kitsune\", \"playWEB\", \"TEPES\", \"XEBEC\", \"NTb\", \"BYNDR\", \"ALLEYESONME\", \"SiC\"), \"WEB-DL\") : []",
     "score": 60,
     "enabled": true
   },
   {
-    "expression": "/*#Radarr*/ /*WEB-DL MoVie Tier 4*/ queryType=='movie' ? quality(regexMatched(streams, \"AJP69\", \"BLUTONiUM\", \"CRFW\", \"Cinefeel\", \"CtrlHD\", \"FIEND\", \"KHN\", \"KiNGS\", \"LAZY\", \"MADSKY\", \"MZABI\", \"NOSiViD\", \"NPMS\", \"NTG\", \"QOQ\", \"SA89\", \"SMURF\", \"SbR\", \"TOMMY\", \"TVSmash\", \"TeamSyndicate\", \"WELP\", \"ZoroSenpai\", \"monkee\", \"RAWR\", \"ABM\", \"BTBN\", \"SiC\", \"FANBOY\"), \"WEB-DL\") : []",
+    "expression": "/*#Radarr*/ /*WEB-DL MoVie Tier 4*/ queryType=='movie' ? quality(regexMatched(streams, \"AJP69\", \"BLUTONiUM\", \"CRFW\", \"Cinefeel\", \"CtrlHD\", \"FIEND\", \"KHN\", \"KiNGS\", \"LAZY\", \"MADSKY\", \"MZABI\", \"NOSiViD\", \"NPMS\", \"NTG\", \"QOQ\", \"SA89\", \"SMURF\", \"SbR\", \"TOMMY\", \"TVSmash\", \"TeamSyndicate\", \"WELP\", \"ZoroSenpai\", \"monkee\", \"RAWR\", \"ABM\", \"BTBN\", \"FANBOY\", \"RUDR\", \"DUDU\"), \"WEB-DL\") : []",
     "score": 40,
     "enabled": true
   },
