@@ -6,7 +6,7 @@
   },
   {
     "name": "3D",
-    "pattern": "/(?<=\\b[12]\\d{3}\\b).*\\b((Blu[-]?ray|BD)?3D|((H(alf)?|F(ull)?).?)?(O(ver)?.?U(nder)?|S(ide)?[\\W_]?B(y)?.?S(ide)?))\\b/i",
+    "pattern": "/(?<=\\b[12]\\d{3}\\b).*\\b((Blu[ ._-]?ray|BD)?3D|((H(alf)?|F(ull)?).?)?(O(ver)?.?U(nder)?|S(ide)?[\\W_]?B(y)?.?S(ide)?))\\b/i",
     "score": 0
   },
   {
@@ -206,7 +206,7 @@
   },
   {
     "name": "Basic HDR Formats",
-    "pattern": "/\\bHDR(\\b|\\d)|\\b(DV|Dovi|Dolby[ .]?Vision|HLG|PQ(10)?)\\b/i",
+    "pattern": "/\\bHDR(\\b|\\d)|\\b(DV|Dovi|Dolby[ ._-]?Vision|HLG|PQ(10)?)\\b/i",
     "score": 0
   },
   {
@@ -416,7 +416,7 @@
   },
   {
     "name": "DTS-HD MA",
-    "pattern": "/\\b(dts[-_. ]?(ma|hd([-_. ]?ma)?|xll))(\\b|\\d)/i",
+    "pattern": "/\\b(dts[ ._-]?(ma|hd([ ._-]?ma)?|xll))(\\b|\\d)/i",
     "score": 0
   },
   {
@@ -481,17 +481,22 @@
   },
   {
     "name": "Dolby Digital +",
-    "pattern": "/\\bDD[P+]|\\b(e[-_. ]?ac3)\\b/i",
+    "pattern": "/\\bDD[P+]|\\b(E[ ._-]?AC[ ._-]?3)\\b/i",
     "score": 0
   },
   {
     "name": "Dolby Vision",
-    "pattern": "/\\b(DV|Dovi|Dolby[ .]?Vision)\\b/i",
+    "pattern": "/\\b(DV|Dovi|Dolby[ ._-]?Vision)\\b/i",
     "score": 0
   },
   {
     "name": "Dolby Vision (Without Fallback)",
-    "pattern": "/(?<=^(?!.*(HDR|HULU|REMUX|BLU[-]?RAY)).*?)\\b(DV|Dovi|Dolby[ .]?Vision)\\b/i",
+    "pattern": "/(?<=^(?!.*(HDR|HULU|REMUX|BLU[ ._-]?RAY)).*?)\\b(DV|Dovi|Dolby[ ._-]?Vision)\\b/i",
+    "score": 0
+  },
+  {
+    "name": "DrS",
+    "pattern": "/(?<=^|[\\s.-])DrS\\b/i",
     "score": 0
   },
   {
@@ -651,7 +656,7 @@
   },
   {
     "name": "Full Disc",
-    "pattern": "/^(?!.*\\b((?<!HD[-_. ]|HD)DVD|BDRip|MKV|XviD|WMV|d3g|(BD)?REMUX|^(?=.*1080p)(?=.*HEVC)|[xh][-_. ]?26[45]|German.*[DM]L|((?<=\\d{4}).*German.*([DM]L)?)(?=.*\\b(AVC|HEVC|VC[-_. ]?1|MVC|MPEG[-_. ]?2)\\b))\\b)(((?=.*\\b(Blu[-_. ]?ray|BD|HD[-_. ]?DVD)\\b)(?=.*\\b(AVC|HEVC|VC[-_. ]?1|MVC|MPEG[-_. ]?2|BDMV|ISO)\\b))|^((?=.*\\b(((?=.*\\b((.*_)?COMPLETE.*|Dis[ck])\\b)(?=.*(Blu[-_. ]?ray|HD[-_. ]?DVD)))|3D[-_. ]?BD|BR[-_. ]?DISK|Full[-_. ]?Blu[-_. ]?ray|^((?=.*((BD|UHD)[-_. ]?(25|50|66|100|ISO)))))))).*|(AVC|DVD5|DVD9|MPEG[-]?2|NTSC|\\bPAL\\b|VC[-]?1|VOB[-_. ]?IFO|COMPLETE[-_. ]?(UHD)?[-_. ]?BLU[-_. ]?RAY|BR[-]?DISK)/i",
+    "pattern": "/^(?!.*\\b((?<!HD[ ._-]|HD)DVD|BDRip|MKV|XviD|WMV|d3g|(BD)?REMUX|^(?=.*1080p)(?=.*HEVC)|[xh][ ._-]?26[45]|German.*[DM]L|((?<=\\d{4}).*German.*([DM]L)?)(?=.*\\b(AVC|HEVC|VC[ ._-]?1|MVC|MPEG[ ._-]?2)\\b))\\b)(((?=.*\\b(Blu[ ._-]?ray|BD|HD[ ._-]?DVD)\\b)(?=.*\\b(AVC|HEVC|VC[ ._-]?1|MVC|MPEG[ ._-]?2|BDMV|ISO)\\b))|^((?=.*\\b(((?=.*\\b((.*_)?COMPLETE.*|Dis[ck])\\b)(?=.*(Blu[ ._-]?ray|HD[ ._-]?DVD)))|3D[ ._-]?BD|BR[ ._-]?DISK|Full[ ._-]?Blu[ ._-]?ray|^((?=.*((BD|UHD)[ ._-]?(25|50|66|100|ISO)))))))).*|(AVC|DVD5|DVD9|MPEG[ ._-]?2|NTSC|\\bPAL\\b|\\bVC[ ._-]?1\\b|VOB[ ._-]?IFO|COMPLETE[ ._-]?(UHD)?[ ._-]?BLU[ ._-]?RAY|BR[ ._-]?DISK)/i",
     "score": 0
   },
   {
@@ -1296,7 +1301,7 @@
   },
   {
     "name": "Precompiled-8e9b04f9",
-    "pattern": "/(?:\\b(dts[-_. ]?(ma|hd([-_. ]?ma)?|xll))(\\b|\\d)|\\b(dts[-_. :]?x)\\b(?!\\d)|\\b(l?)PCM(\\b|\\d)|True[ .-]?HD[ .-]?)/i",
+    "pattern": "/(?:\\b(dts[ ._-]?(ma|hd([ ._-]?ma)?|xll))(\\b|\\d)|\\b(dts[-_. :]?x)\\b(?!\\d)|\\b(l?)PCM(\\b|\\d)|True[ .-]?HD[ .-]?)/i",
     "score": 0
   },
   {
@@ -1571,7 +1576,7 @@
   },
   {
     "name": "Sing Along",
-    "pattern": "/(?<=\\b[12]\\d{3}\\b).*\\b(Sing[-_. ]Along)\\b/i",
+    "pattern": "/(?<=\\b[12]\\d{3}\\b).*\\b(Sing[ ._-]Along)\\b/i",
     "score": 0
   },
   {
