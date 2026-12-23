@@ -425,12 +425,12 @@
     "enabled": true
   },
   {
-    "expression": "/*#Radarr*/ /*720p Quality Tier 5*/ queryType=='movie' ?merge(quality(resolution(negate(regexMatched(streams, \"Remux\"), regexMatched(streams, \"Precompiled-7396d3cd\")), \"720p\"), \"BluRay\", \"BluRay REMUX\"), quality(resolution(negate(regexMatched(streams, \"Remux\"), regexMatched(streams, \"Precompiled-7396d3cd\")), \"720p\"), \"WEBRip\")): []",
+    "expression": "/*#Radarr*/ /*720p Quality Tier 5*/ queryType=='movie' ?merge(quality(resolution(negate(regexMatched(streams, \"Remux\"), regexMatched(streams, \"Precompiled-7a35bb3d\")), \"720p\"), \"BluRay\", \"BluRay REMUX\"), quality(resolution(negate(regexMatched(streams, \"Remux\"), regexMatched(streams, \"Precompiled-7a35bb3d\")), \"720p\"), \"WEBRip\")): []",
     "score": 141000,
     "enabled": true
   },
   {
-    "expression": "/*#Sonarr*/ /*720p Quality Tier 5*/ queryType=='series' ? quality(resolution(negate(regexMatched(streams, \"Remux\"), regexMatched(streams, \"ATELiER\", \"BV\", \"Chotab\", \"de[42]\", \"EA\", \"EDPH\", \"E.N.D\", \"ESiR\", \"FraMeSToR\", \"GS88\", \"HDMaNiAcS\", \"HiP\", \"iFT\", \"KASHMiR\", \"LiNG\", \"LoRD\", \"nmd\", \"NyHD\", \"ORiGEN\", \"playHD\", \"RiCO\", \"RO\", \"rttr\", \"SaNcTi\", \"SPHD\", \"TnP\", \"W4NK3R\", \"WiLF\", \"WMING\", \"ZIMBO\", \"IMNEWHERE\", \"LAZY\", \"ENDSkY\", \"BAT1\", \"CRiME\", \"HDL\", \"REPTiLE\", \"SuBHD\", \"OmertaHD\", \"SillyBird\", \"FANDANGO\", \"NorTV\", \"iNFLiKTED\", \"PiPicK\", \"MDR\", \"HDV\", \"HDv0T\", \"Krispy\", \"Eby\", \"ToK\", \"PerfectionHD\", \"OB1\", \"ZiNC\", \"BBW\", \"iLL\", \"RDK123\", \"E76\", \"JewelBox\", \"HDxT\", \"FTO\", \"IMF\", \"GrapeHD\", \"O2STK\", \"DiRTY\", \"WiHD\", \"NoVA\", \"MCR\", \"Narkyy\", \"Kururun\", \"ARiN\", \"JKP\", \"NiP\", \"Cache\", \"CALiGARi\", \"greenHD\", \"Moshy\", \"ShAnKs\", \"WESTSiDE\", \"KamiKaze\", \"AZVD\", \"SPEED\", \"GutS\", \"Ivandro\", \"TAiCHi\", \"Friday\", \"AFKI\", \"Noir\", \"Floppy\")), \"720p\"), \"BluRay\", \"BluRay REMUX\") : []",
+    "expression": "/*#Sonarr*/ /*720p Quality Tier 5*/ queryType=='series' ? quality(resolution(negate(regexMatched(streams, \"Remux\"), regexMatched(streams, \"ATELiER\", \"BV\", \"Chotab\", \"de[42]\", \"EA\", \"EDPH\", \"E.N.D\", \"ESiR\", \"FraMeSToR\", \"GS88\", \"HDMaNiAcS\", \"HiP\", \"iFT\", \"KASHMiR\", \"LiNG\", \"LoRD\", \"nmd\", \"NyHD\", \"ORiGEN\", \"playHD\", \"RiCO\", \"RO\", \"rttr\", \"SaNcTi\", \"SPHD\", \"TnP\", \"W4NK3R\", \"WiLF\", \"WMING\", \"ZIMBO\", \"IMNEWHERE\", \"LAZY\", \"ENDSkY\", \"BAT1\", \"CRiME\", \"HDL\", \"REPTiLE\", \"SuBHD\", \"OmertaHD\", \"SillyBird\", \"FANDANGO\", \"NorTV\", \"iNFLiKTED\", \"PiPicK\", \"MDR\", \"HDV\", \"HDv0T\", \"Krispy\", \"Eby\", \"ToK\", \"PerfectionHD\", \"OB1\", \"ZiNC\", \"BBW\", \"iLL\", \"RDK123\", \"E76\", \"JewelBox\", \"HDxT\", \"FTO\", \"IMF\", \"GrapeHD\", \"O2STK\", \"DiRTY\", \"WiHD\", \"NoVA\", \"MCR\", \"Narkyy\", \"Kururun\", \"ARiN\", \"JKP\", \"NiP\", \"Cache\", \"CALiGARi\", \"greenHD\", \"Moshy\", \"ShAnKs\", \"WESTSiDE\", \"KamiKaze\", \"AZVD\", \"SPEED\", \"GutS\", \"Ivandro\", \"TAiCHi\", \"Friday\", \"AFKI\", \"Noir\", \"Floppy\", \"KiRBS\")), \"720p\"), \"BluRay\", \"BluRay REMUX\") : []",
     "score": 141000,
     "enabled": true
   },
@@ -1220,12 +1220,12 @@
     "enabled": true
   },
   {
-    "expression": "/*#Radarr*/ /*WEB-DL MoVie Tier 4*/ queryType=='movie' ? quality(regexMatched(streams, \"AJP69\", \"BLUTONiUM\", \"CRFW\", \"Cinefeel\", \"CtrlHD\", \"FIEND\", \"KHN\", \"KiNGS\", \"LAZY\", \"MADSKY\", \"MZABI\", \"NOSiViD\", \"NPMS\", \"NTG\", \"QOQ\", \"SA89\", \"SMURF\", \"SbR\", \"TOMMY\", \"TVSmash\", \"TeamSyndicate\", \"WELP\", \"ZoroSenpai\", \"monkee\", \"RAWR\", \"ABM\", \"BTBN\", \"FANBOY\", \"RUDR\", \"DUDU\"), \"WEB-DL\") : []",
+    "expression": "/*#Radarr*/ /*WEB-DL MoVie Tier 4*/ queryType=='movie' ? quality(regexMatched(streams, \"AJP69\", \"BLUTONiUM\", \"CRFW\", \"Cinefeel\", \"CtrlHD\", \"FIEND\", \"KHN\", \"KiNGS\", \"LAZY\", \"MADSKY\", \"MZABI\", \"NOSiViD\", \"NPMS\", \"NTG\", \"QOQ\", \"SA89\", \"SMURF\", \"SbR\", \"TOMMY\", \"TVSmash\", \"TeamSyndicate\", \"WELP\", \"ZoroSenpai\", \"monkee\", \"RAWR\", \"ABM\", \"BTBN\", \"FANBOY\", \"RUDR\", \"DUDU\", \"APEX\"), \"WEB-DL\") : []",
     "score": 40,
     "enabled": true
   },
   {
-    "expression": "/*#Radarr*/ /*WEB-DL MoVie Tier 5*/ queryType=='movie' ? quality(regexMatched(streams, \"APEX\", \"BLOOM\", \"HHWEB\", \"PTP\", \"RTN\", \"ViSUM\", \"dB\"), \"WEB-DL\") : []",
+    "expression": "/*#Radarr*/ /*WEB-DL MoVie Tier 5*/ queryType=='movie' ? quality(regexMatched(streams, \"BLOOM\", \"HHWEB\", \"PTP\", \"RTN\", \"ViSUM\", \"dB\"), \"WEB-DL\") : []",
     "score": 20,
     "enabled": true
   },
