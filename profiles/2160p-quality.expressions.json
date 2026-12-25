@@ -606,7 +606,7 @@
   },
   {
     "expression": "/*#Radarr*/ /*BCORE*/ queryType=='movie' ? quality(regexMatched(streams, \"Bravia Core\"), \"WEB-DL\") : []",
-    "score": 7000,
+    "score": 8000,
     "enabled": true
   },
   {
@@ -1020,13 +1020,18 @@
     "enabled": true
   },
   {
+    "expression": "/*#Radarr*/ /*IMAX Enhanced*/ queryType=='movie' ? regexMatched(streams, \"IMAX Enhanced\") : []",
+    "score": 1000,
+    "enabled": true
+  },
+  {
     "expression": "/*#Radarr*/ /*IMF*/ queryType=='movie' ? quality(regexMatched(streams, \"Interoperable Master Format\"), \"WEBRip\") : []",
     "score": 0,
     "enabled": true
   },
   {
     "expression": "/*#Radarr*/ /*MA*/ queryType=='movie' ? quality(regexMatched(streams, \"Movies Anywhere\"), \"WEB-DL\") : []",
-    "score": 6000,
+    "score": 7000,
     "enabled": true
   },
   {
@@ -1051,7 +1056,7 @@
   },
   {
     "expression": "/*#Radarr*/ /*Movies Anywhere Enhancement*/ queryType=='movie' ? negate(quality(negate(resolution(regexMatched(streams, \"Movies Anywhere\"), \"2160p\"), regexMatched(streams, \"Movies Anywhere\")), \"WEBRip\"), negate(resolution(regexMatched(streams, \"Movies Anywhere\"), \"2160p\"), regexMatched(streams, \"Movies Anywhere\"))) : []",
-    "score": -2000,
+    "score": -3000,
     "enabled": true
   },
   {

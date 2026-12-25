@@ -990,6 +990,11 @@
     "score": 0
   },
   {
+    "name": "IMAX Enhanced",
+    "pattern": "/^(?=.*\\b((DSNP|BC|B?CORE)\\b|Disney\\+)(?=.*\\bWEB[ ._-]?(DL|Rip)\\b))(?=.*\\b((?<!NON[ ._-])IMAX)\\b)|^(?=.*\\b(IMAX[ ._-]Enhanced)\\b)/i",
+    "score": 0
+  },
+  {
     "name": "IMF",
     "pattern": "/(?<=^|[\\s.-])IMF\\b/i",
     "score": 0
