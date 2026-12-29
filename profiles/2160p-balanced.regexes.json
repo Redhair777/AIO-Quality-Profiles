@@ -610,6 +610,11 @@
     "score": 0
   },
   {
+    "name": "EMUWAREZ",
+    "pattern": "/(?<=^|[\\s.-])EMUWAREZ\\b/i",
+    "score": 0
+  },
+  {
     "name": "ENDSkY",
     "pattern": "/(?<=^|[\\s.-])ENDSkY\\b/i",
     "score": 0
