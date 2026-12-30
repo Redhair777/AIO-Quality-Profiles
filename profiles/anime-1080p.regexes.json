@@ -1845,6 +1845,11 @@
     "score": 0
   },
   {
+    "name": "Tom and Jerry",
+    "pattern": "/^tom[ ._-]+and[ ._-]+jerry[ ._-]+the[ ._-]+golden[ ._-]+era[ ._-]+anthology.*\\b/i",
+    "score": 0
+  },
+  {
     "name": "ToonsHub",
     "pattern": "/\\b(ToonsHub)\\b/i",
     "score": 0
