@@ -1846,7 +1846,7 @@
   },
   {
     "name": "Tom and Jerry",
-    "pattern": "/^tom[ ._-]+and[ ._-]+jerry[ ._-]+the[ ._-]+golden[ ._-]+era[ ._-]+anthology.*\\b/i",
+    "pattern": "/^(?:tom[ ._-]+and[ ._-]+jerry[ ._-]+the[ ._-]+golden[ ._-]+era[ ._-]+anthology|tom[ ._-]+and[ ._-]+jerry[ ._-]+hanna[ ._-]+barbera).*\\b/i",
     "score": 0
   },
   {
